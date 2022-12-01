@@ -1,21 +1,13 @@
-import { StyleSheet, Text, View } from 'react-native';
 import React from 'react';
+import AppEntry from 'AppEntry';
 
 const App = () => {
 	return (
-		<View style={styles.root}>
-			<Text>App</Text>
-		</View>
+		<React.Fragment>
+			<AppEntry />
+		</React.Fragment>
 	);
 };
 
 export default App;
 
-const styles = StyleSheet.create({
-	root: {
-		backgroundColor: 'white',
-		flex: 1,
-		justifyContent: 'center',
-		alignItems: 'center'
-	}
-});

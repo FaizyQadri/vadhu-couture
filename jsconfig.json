@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "*": ["src/*"],
+        "@src/*": ["./src/*"],
+        "@assets/*": ["./src/assets/*"],
+        "@components/*": ["./src/components/*"],
+        "@redux/*": ["./src/redux/*"],
+        "@routes/*": ["./src/routes/*"],
+        "@screens/*": ["./src/screens/*"],
+        "@services/*": ["./src/services/*"],
+        "@utils/*":["./src/utils/*"],
+        
+      }
+    }
+  }
+  

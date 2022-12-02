@@ -19,7 +19,7 @@ const ForgetView = () => {
 				</View>
 		        <View style={styles.subContainer}>
 					<View style={styles.containerMargin}>
-			       <GlobalTextInput/>
+			       <GlobalTextInput />
 					</View>
 					<View style={styles.marginHorizontalContainer}>
 					<GlobalButton name="Send"/>

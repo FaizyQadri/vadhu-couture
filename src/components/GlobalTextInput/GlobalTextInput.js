@@ -1,13 +1,26 @@
-import { Text, TextInput, View } from 'react-native';
+import { Text, TextInput, TouchableOpacity, View } from 'react-native';
 import React from 'react';
 import styles from './GlobalTextInputStyle';
-const GlobalTextInput = ({name = "Enter your mobile number"}) => {
+const GlobalTextInput = ({ name = "Enter your mobile number", leftSvg = null, rigthSvg = null, onpress={}, externalStyle }) => {
+
 	return (
-			<View>
+		<View style={{ ...styles.textInput, ...externalStyle, paddingHorizontal: typeof leftSvg != "undefined" ? 0 : heightToDp(3), }}>
+			<View style={{ ...styles.marginLeft }}>
+				{leftSvg}
+			</View>
+			<View style={{ flex: 1 }}>
 				<TextInput
 					placeholder={name}
-					style={styles.textInput} />
-                    </View>	
+				/>
+			</View>
+			<View style={{zIndex:100}}>
+			<TouchableOpacity
+				onPress={onpress}
+				style={{ ...styles.marginRight }}>
+				{rigthSvg}
+			</TouchableOpacity>
+					</View>
+		</View>
 	);
 };
 

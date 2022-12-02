@@ -50,7 +50,10 @@ const fonts = {
 	quicksandRegular12: getFonts(3, 'Quicksand-Regular'),
 	quicksandRegular14: getFonts(3.5, 'Quicksand-Regular'),
 	quicksandMedium14: getFonts(3.5, 'Quicksand-Medium'),
-	quicksandBold12: getFonts(3, 'Quicksand-Bold')
+	quicksandBold12: getFonts(3, 'Quicksand-Bold'),
+	quicksandSemiBold14: getFonts(3.5, 'Quicksand-SemiBold'),
+	quicksandMedium15: getFonts(3.6, 'Quicksand-Medium'),
+	quicksandMedium24: getFonts(5.5, 'Quicksand-SemiBold'),
 
 };
 

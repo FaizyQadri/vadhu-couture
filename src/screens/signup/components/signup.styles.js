@@ -1,4 +1,4 @@
-import { colors, spacing } from '@src/utils/constants';
+import { colors, fonts, heightToDp, spacing, widthToDp } from '@src/utils/constants';
 import { StyleSheet } from 'react-native';
 
 const styles = StyleSheet.create({
@@ -6,18 +6,52 @@ const styles = StyleSheet.create({
 		backgroundColor: colors.white,
 		flex: 1,
 	},
+	wrapper:{
+		flexGrow:1
+	},
 	main: {
-		flex: 2,
-		marginTop: spacing.vertical_spacing
+		marginTop: spacing.top_spacing,
+	},
+	skipWrapper: {
+		flex: 1,
+		alignItems: 'flex-end',
+		justifyContent: 'flex-end',
+		marginVertical: spacing.top_spacing,
+	},
+	skipText: {
+		...fonts.quicksandRegular14,
+		marginVertical: spacing.top_spacing,
 	},
 	appVersionWrapper: {
+		flex: .3,
 		justifyContent: 'flex-end',
 		alignItems: 'center',
-		flex: 1,
-		bottom: 30,
+		bottom: spacing.top_spacing,
 	},
 	appVersionTxt: {
 		color: colors.grayishBlue,
+		marginVertical: spacing.top_spacing,
+	},
+	termsTxt: {
+		color: colors.black,
+		...fonts.quicksandRegular12,
+		flex: 1,
+		textAlignVertical:'center'
+	},
+	termPrivacy: {
+		...fonts.quicksandBold12,
+		color: colors.black,
+		textDecorationLine:'underline',
+		textDecorationColor:colors.black
+	},
+	checkboxWrapper: {
+		flexDirection: 'row',
+		justifyContent: 'center',
+	},
+	checkbox: {
+		width: heightToDp(3.2),
+		height: heightToDp(3.2),
+		marginRight: widthToDp(2),
 	}
 });
 export default styles;

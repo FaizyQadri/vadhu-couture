@@ -56,7 +56,10 @@ const styles = StyleSheet.create({
 	},
 	marginHorizontalContainer:{
 		marginHorizontal:widthToDp(9),
-		marginTop:heightToDp(3.5)
+		marginTop:heightToDp(4.1)
+	},
+	marginVerticalStyle:{
+		marginVertical:heightToDp(2)
 	}
 });
 export default styles;

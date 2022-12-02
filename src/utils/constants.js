@@ -30,12 +30,14 @@ const colors = {
 
 const spacing = {
 	horizonatl_spacing: Math.round(widthToDp(4)),
-	vertical_spacing:Math.round(heightToDp(2)),
+	vertical_spacing: Math.round(heightToDp(1.2)),
+	top_spacing: Math.round(heightToDp(2))
 };
 
 const size = {
 	accentBtnHeight: Math.round(heightToDp(6)),
 	accentBtnRadius: Math.round(widthToDp(3)),
+	loginBorderRadius: Math.round(widthToDp(12.8))
 };
 
 // fonts
@@ -45,8 +47,10 @@ const getFonts = (fontSize, fontFamily) => ({
 });
 
 const fonts = {
-	quicksandRegular12:getFonts(3,'Quicksand-Regular'),
+	quicksandRegular12: getFonts(3, 'Quicksand-Regular'),
+	quicksandRegular14: getFonts(3.5, 'Quicksand-Regular'),
 	quicksandMedium14: getFonts(3.5, 'Quicksand-Medium'),
+	quicksandBold12: getFonts(3, 'Quicksand-Bold')
 
 };
 

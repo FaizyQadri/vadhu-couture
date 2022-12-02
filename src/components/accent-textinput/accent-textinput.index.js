@@ -3,8 +3,9 @@ import React from 'react';
 import styles from './accent-textinput.styles';
 import PropTypes from 'prop-types';
 import { colors } from '@utils/constants';
-import EyeClose from '@assets/svg/EyeClose';
-import EyeOpen from '@assets/svg/EyeOpen';
+import EyeOpen from '@assets/svg/eye-open';
+import EyeClose from '@assets/svg/eye-close';
+
 
 const AccentTextInput = ({
 	value = '',
@@ -14,6 +15,7 @@ const AccentTextInput = ({
 	keyboardType = 'default',
 	secureTextEntry,
 	showPassword,
+	placeholderTextColor = colors.black,
 	onShowPassword = () => null,
 	showEye,
 	name,
@@ -30,7 +32,7 @@ const AccentTextInput = ({
 					maxLength={maxLength}
 					onChangeText={text => onChangeText(name, text)}
 					placeholder={placeholder}
-					placeholderTextColor={colors.grayishBlue}
+					placeholderTextColor={placeholderTextColor}
 					keyboardType={keyboardType}
 					{...props}
 				/>
@@ -41,6 +43,14 @@ const AccentTextInput = ({
 						{showPassword ? <EyeOpen /> : <EyeClose />}
 					</TouchableOpacity>
 				)}
+				<View style={{
+					position: 'absolute',
+					width: '100%',
+					height: '100%',
+					backgroundColor: colors.gold,
+					opacity: .18,
+					zIndex: -1,
+				}} />
 			</View>
 		</React.Fragment>
 	);
@@ -57,5 +67,6 @@ AccentTextInput.propTypes = {
 	showEye: PropTypes.bool,
 	showPassword: PropTypes.bool,
 	onShowPassword: PropTypes.func,
+	placeholderTextColor: PropTypes.string,
 };
 export default AccentTextInput;

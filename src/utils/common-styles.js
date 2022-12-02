@@ -5,6 +5,7 @@ const commonStyles = StyleSheet.create({
 	root: {
 		backgroundColor: colors.white,
 		flex: 1,
+		// paddingHorizontal: spacing.horizonatl_spacing
 	}
 });
 

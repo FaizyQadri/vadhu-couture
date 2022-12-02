@@ -3,13 +3,13 @@ import { colors, fonts, heightToDp, size, spacing, widthToDp } from '@utils/cons
 
 const styles = StyleSheet.create({
 	textinputConatiner:{
-		backgroundColor: colors.lightGray,
+		// backgroundColor: colors.gold,
+		// opacity:.29,
 		width: '100%',
 		height: size.accentBtnHeight,
-		borderColor: colors.black_ripple_color,
-		borderWidth: .6,
+		// borderColor: colors.black_ripple_color,
+		// borderWidth: .6,
 		borderRadius: 2,
-		paddingHorizontal: spacing.horizonatl_spacing,
 		marginVertical: spacing.vertical_spacing,
 		flexDirection: 'row',
 		alignItems: 'center',
@@ -18,8 +18,8 @@ const styles = StyleSheet.create({
 	textinputWrapper:{
 		flex: 1,
 		...fonts.quicksandRegular12,
+		paddingHorizontal: spacing.horizonatl_spacing,
 		width: '100%',
-		backgroundColor: colors.lightGray,
 		color: colors.black,
 		flexDirection: 'row',
 		alignItems: 'center',
@@ -36,6 +36,9 @@ const styles = StyleSheet.create({
 		...fonts.quicksandRegular12,
 		alignSelf: 'center',
 	},
+	eye:{
+		padding:spacing.horizonatl_spacing,
+	}
 });
 
 export default styles;

@@ -10,7 +10,7 @@ const AppEntry = () => {
 			<KeyboardAvoidingView style={[commonStyles.root]}>
 				<StatusBar 
 					animated 
-					backgroundColor={colors.strongRed} 
+					backgroundColor={colors.ue_red} 
 					barStyle='dark-content' />
 				<RootStackNavigator />
 			</KeyboardAvoidingView>

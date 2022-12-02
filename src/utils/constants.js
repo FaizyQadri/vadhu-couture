@@ -14,11 +14,11 @@ const heightToDp = (value) => {
 const colors = {
 	white: '#FFFFFF',
 	black: '#000000',
-	strongRed: '#B90004',
+	ue_red: '#B90004',
 	gold: '#AC8400',
 	darkGray: '#636363',
 	lightGray: '#FAFAFA',
-	grayishBlue:'#727D8D',
+	grayishBlue: '#727D8D',
 	grey: '#707070',
 	platinum: '#E4E4E4',
 	black_ripple_color: 'rgba(0,0,0,0.2)',
@@ -29,7 +29,13 @@ const colors = {
 };
 
 const spacing = {
-	horizonatl_spacing: Math.round(widthToDp(2)),
+	horizonatl_spacing: Math.round(widthToDp(4)),
+	vertical_spacing:Math.round(heightToDp(2)),
+};
+
+const size = {
+	accentBtnHeight: Math.round(heightToDp(6)),
+	accentBtnRadius: Math.round(widthToDp(3)),
 };
 
 // fonts
@@ -39,7 +45,9 @@ const getFonts = (fontSize, fontFamily) => ({
 });
 
 const fonts = {
+	quicksandRegular12:getFonts(3,'Quicksand-Regular'),
 	quicksandMedium14: getFonts(3.5, 'Quicksand-Medium'),
+
 };
 
 // refs
@@ -53,5 +61,6 @@ export {
 	colors,
 	spacing,
 	fonts,
+	size,
 	constantRefs
 };

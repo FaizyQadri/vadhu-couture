@@ -1,5 +1,5 @@
 import React from 'react';
-import ForgetView from './components/forget.view';
+import ForgetView from './components/contact-us.view';
 
 
 const ForgetScreen = () => {

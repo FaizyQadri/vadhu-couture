@@ -2,9 +2,8 @@ import { Text, View } from 'react-native';
 import React from 'react';
 import styles from './reset.styles';
 import { colors, fonts } from '@utils/constants';
-import GlobalTextInput from '@components/GlobalTextInput/GlobalTextInput';
+import GlobalTextInput from '@components/global.textInput/global.textInput';
 import GlobalButton from '@components/global.button/global.button';
-import { password, setPassword } from '../reset.hook';
 import PadLock from '@assets/svg/pad-lock';
 import Check from '@assets/svg/check';
 import EyeOpen from '@assets/svg/eye-open';
@@ -12,8 +11,7 @@ import EyeClose from '@assets/svg/eye-close';
 const ResetView = () => {
 	// function
 	const togglePassword = () => {
-		console.log('asdasdad');
-		setPassword(!password);
+		// setPassword(!password);
 	};
 	return (
 		<View style={styles.root}>

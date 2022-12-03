@@ -9,6 +9,9 @@ import ResetPasswordScreen from '@screens/reset/reset-password.screen';
 import SuccessScreen from '@screens/success/success.screen';
 import OtpScreen from '@screens/otp/otp.screen';
 import HomeScreen from '@screens/home/home.screens';
+import ResetPasswordScreen from '@screens/reset/reset-password.screen';
+import ForgetScreen from '@screens/forget/forget_password.screen';
+
 
 const Stack = createNativeStackNavigator();
 

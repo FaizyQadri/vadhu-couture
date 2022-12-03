@@ -27,6 +27,7 @@ const AuthenticationTabNavigator = () => {
 				<Tab.Navigator
 					// style={styles.tabRoot}
 					sceneContainerStyle={styles.sceneContainerStyle}
+					keyboardDismissMode="on-drag"
 					// screenOptions={{
 					// 	tabBarActiveTintColor: colors.gold,
 					// 	tabBarStyle: styles.tabBarStyle,

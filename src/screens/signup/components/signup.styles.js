@@ -47,11 +47,14 @@ const styles = StyleSheet.create({
 	checkboxWrapper: {
 		flexDirection: 'row',
 		justifyContent: 'center',
+		marginVertical:heightToDp(2)
 	},
 	checkbox: {
-		width: heightToDp(3.2),
-		height: heightToDp(3.2),
+		width: widthToDp(5),
+		height: widthToDp(5),
 		marginRight: widthToDp(2),
+		transform:[{scale:1}],
+
 	}
 });
 export default styles;

@@ -1,4 +1,4 @@
-import { Text, TextInput, View } from 'react-native';
+import { Text, View } from 'react-native';
 import React from 'react';
 import styles from './Forget.styles';
 import { colors, fonts } from 'utils/constants';
@@ -17,15 +17,15 @@ const ForgetView = () => {
 					<Text style={{...fonts.quicksandMedium24,color:colors.white}}>Forgot Password</Text>
 					<Text style={{...fonts.quicksandMedium15,color:colors.white,marginTop:10}}>Enter your Mobile No</Text>
 				</View>
-		        <View style={styles.subContainer}>
+				<View style={styles.subContainer}>
 					<View style={styles.containerMargin}>
-			       <GlobalTextInput />
+						<GlobalTextInput />
 					</View>
 					<View style={styles.marginHorizontalContainer}>
-					<GlobalButton name="Send"/>
+						<GlobalButton name="Send"/>
 					</View>
 				</View>
-					</View>
+			</View>
 		</View>
 	);
 };

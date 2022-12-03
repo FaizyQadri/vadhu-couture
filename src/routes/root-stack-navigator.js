@@ -16,7 +16,7 @@ const RootStackNavigator = () => {
 		<NavigationContainer ref={constantRefs.navigationRef}>
 			<Stack.Navigator
 				screenOptions={{ gestureEnabled: true }}
-				initialRouteName='Forget'>
+				initialRouteName='AuthenticationTabNavigator'>
 				<Stack.Group
 					screenOptions={{
 						animation: 'slide_from_bottom'
@@ -28,39 +28,38 @@ const RootStackNavigator = () => {
 							headerShown: false
 						}}
 					/>
-					 
 				</Stack.Group>
-						<Stack.Screen
-						name='Forget'
-						component={ForgetScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='Forget'
+					component={ForgetScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Reset'
-						component={ResetPasswordScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='Reset'
+					component={ResetPasswordScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Success'
-						component={SuccessScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='Success'
+					component={SuccessScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Otp'
-						component={OtpScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='Otp'
+					component={OtpScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 			</Stack.Navigator>
 		</NavigationContainer>
 	);

@@ -2,9 +2,10 @@ import { Text,  View } from 'react-native';
 import React from 'react';
 import styles from './forget.styles';
 import { colors, fonts } from '@utils/constants';
-import GlobalTextInput from '@components/GlobalTextInput/GlobalTextInput';
+import GlobalTextInput from '@components/global.textInput/global.textInput';
 import GlobalButton from '@components/global.button/global.button';
 import BackArrow from '@assets/svg/back-arrow';
+import AccentTextInput from '@components/accent-textinput/accent-textinput.index';
 
 const ForgetView = () => {
 	return (
@@ -19,7 +20,7 @@ const ForgetView = () => {
 				</View>
 				<View style={styles.subContainer}>
 					<View style={styles.containerMargin}>
-						<GlobalTextInput />
+					<AccentTextInput placeholder='Enter your mobile number' />
 					</View>
 					<View style={styles.marginHorizontalContainer}>
 						<GlobalButton name="Send" />

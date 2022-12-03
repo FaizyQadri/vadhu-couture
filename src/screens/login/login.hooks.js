@@ -11,6 +11,14 @@ const useLogin = () => {
 	};
 };
 
+
+const useOtp = () => {
+	const navigation = useNavigation();
+	const onOtp = ()=>navigation.navigate('OtpScreen');
+	return {
+		onOtp
+	};
+};
 export {
 	useLogin
 };

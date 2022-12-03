@@ -2,8 +2,8 @@
 import React from 'react';
 import LoginScreen from '@src/screens/login/login.screens';
 import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
-import SignupScreen from '@screens/signup/signup.screens';
 import { colors, fonts, heightToDp, Images, size, spacing, widthToDp } from '@utils/constants';
+import SignupScreen from '@screens/signup/signup.screens';
 import { Image, StyleSheet, View } from 'react-native';
 import commonStyles from '@utils/common-styles';
 

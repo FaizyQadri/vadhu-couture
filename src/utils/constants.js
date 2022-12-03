@@ -12,7 +12,7 @@ const heightToDp = (value) => {
 
 const Images = {
 	saatPherasLogo: require('@assets/images/saat_pheras_logo.png'),
-	success: require('@assets/imagessuccess.png')
+	success: require('@assets/images/success.png')
 };
 
 // colors 

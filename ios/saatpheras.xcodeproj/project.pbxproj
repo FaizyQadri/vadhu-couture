@@ -20,6 +20,24 @@
 		97DDE695CF0945A297789282 /* Quicksand-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */; };
 		ACFD85B1E60D49ABB2B1E062 /* Quicksand-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1EC4054F7A4F432399D4FE4B /* Quicksand-Bold.ttf */; };
 		B2039AA2C6864F0E886BBCE9 /* Quicksand-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 875BC05397D7405DB049D87B /* Quicksand-Medium.ttf */; };
+		96A0B39A13E945C69DB2DF36 /* Fontspring-DEMO-greycliffcf-bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 997D4CA86B2A455BACC11125 /* Fontspring-DEMO-greycliffcf-bold.otf */; };
+		8215FAAF5D9546A29923001C /* Fontspring-DEMO-greycliffcf-boldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 49B3088383504B33BB136E6F /* Fontspring-DEMO-greycliffcf-boldoblique.otf */; };
+		3D44DAA06E19496382AAAA8D /* Fontspring-DEMO-greycliffcf-demibold.otf in Resources */ = {isa = PBXBuildFile; fileRef = CCAED4A01F7A4D31B7A83342 /* Fontspring-DEMO-greycliffcf-demibold.otf */; };
+		9FF4E3FFCC024ED28A9A7481 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = ECCBBE88568149F8A99587D4 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf */; };
+		8385BC433AAB449BB2CA1B2A /* Fontspring-DEMO-greycliffcf-extrabold.otf in Resources */ = {isa = PBXBuildFile; fileRef = B1B68C700C504B79BCC75E5C /* Fontspring-DEMO-greycliffcf-extrabold.otf */; };
+		481C00D7785542D8A41F10E9 /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = B8ED6AAC874748D584574A8C /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf */; };
+		DA75B20468514994852B7A75 /* Fontspring-DEMO-greycliffcf-extralight.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9302231FC3D346FF9D672E06 /* Fontspring-DEMO-greycliffcf-extralight.otf */; };
+		6D1E6D73004449C4B0A8D76B /* Fontspring-DEMO-greycliffcf-extralightoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = F536A8D24674422FB48AC7A0 /* Fontspring-DEMO-greycliffcf-extralightoblique.otf */; };
+		71D33BD5908344A3B513A93E /* Fontspring-DEMO-greycliffcf-heavy.otf in Resources */ = {isa = PBXBuildFile; fileRef = 5EF4CFBE05234AC58C6EE0D3 /* Fontspring-DEMO-greycliffcf-heavy.otf */; };
+		B4CC431276F249ADB77A775E /* Fontspring-DEMO-greycliffcf-heavyoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 52237826E5024C6CB42D1743 /* Fontspring-DEMO-greycliffcf-heavyoblique.otf */; };
+		5100C7A5288E4140A0094FB5 /* Fontspring-DEMO-greycliffcf-light.otf in Resources */ = {isa = PBXBuildFile; fileRef = CB37C011F6AC45F58E8DC0DE /* Fontspring-DEMO-greycliffcf-light.otf */; };
+		5906681A6E0043348E6AEAC7 /* Fontspring-DEMO-greycliffcf-lightoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 216578FC8B7D47FC80D85838 /* Fontspring-DEMO-greycliffcf-lightoblique.otf */; };
+		9A7A899A1D22429BA3D9588C /* Fontspring-DEMO-greycliffcf-medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = D5CEE23FEE864319A7D8AFCF /* Fontspring-DEMO-greycliffcf-medium.otf */; };
+		B5FE9C6BC9CA4EF7AEB4EB46 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 1C41178EF80A43949EC65BA5 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf */; };
+		729B3735874C42FFBF8C726E /* Fontspring-DEMO-greycliffcf-regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9F90DBB147EC4DF0A56FCB95 /* Fontspring-DEMO-greycliffcf-regular.otf */; };
+		5E87607A02F4449683478CFE /* Fontspring-DEMO-greycliffcf-regularoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = CE541113E8574CCAA93B65F4 /* Fontspring-DEMO-greycliffcf-regularoblique.otf */; };
+		ECD3D7F9136B44B0826F6FD5 /* Fontspring-DEMO-greycliffcf-thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = AE1650BC856F4B149DE77130 /* Fontspring-DEMO-greycliffcf-thin.otf */; };
+		4445D632A7524CF8B8CDF389 /* Fontspring-DEMO-greycliffcf-thinoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = A56601C1A3FF4B54A2611E35 /* Fontspring-DEMO-greycliffcf-thinoblique.otf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -56,6 +74,24 @@
 		972E1862B8CF4909A50E4991 /* Quicksand-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-SemiBold.ttf"; path = "../src/assets/fonts/Quicksand-SemiBold.ttf"; sourceTree = "<group>"; };
 		DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-VariableFont_wght.ttf"; path = "../src/assets/fonts/Quicksand-VariableFont_wght.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		997D4CA86B2A455BACC11125 /* Fontspring-DEMO-greycliffcf-bold.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-bold.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-bold.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		49B3088383504B33BB136E6F /* Fontspring-DEMO-greycliffcf-boldoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-boldoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-boldoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CCAED4A01F7A4D31B7A83342 /* Fontspring-DEMO-greycliffcf-demibold.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-demibold.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-demibold.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ECCBBE88568149F8A99587D4 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-demiboldoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-demiboldoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B1B68C700C504B79BCC75E5C /* Fontspring-DEMO-greycliffcf-extrabold.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-extrabold.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-extrabold.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B8ED6AAC874748D584574A8C /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-extraboldoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-extraboldoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9302231FC3D346FF9D672E06 /* Fontspring-DEMO-greycliffcf-extralight.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-extralight.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-extralight.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F536A8D24674422FB48AC7A0 /* Fontspring-DEMO-greycliffcf-extralightoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-extralightoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-extralightoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5EF4CFBE05234AC58C6EE0D3 /* Fontspring-DEMO-greycliffcf-heavy.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-heavy.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-heavy.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		52237826E5024C6CB42D1743 /* Fontspring-DEMO-greycliffcf-heavyoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-heavyoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-heavyoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CB37C011F6AC45F58E8DC0DE /* Fontspring-DEMO-greycliffcf-light.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-light.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-light.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		216578FC8B7D47FC80D85838 /* Fontspring-DEMO-greycliffcf-lightoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-lightoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-lightoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D5CEE23FEE864319A7D8AFCF /* Fontspring-DEMO-greycliffcf-medium.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-medium.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-medium.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1C41178EF80A43949EC65BA5 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-mediumoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-mediumoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9F90DBB147EC4DF0A56FCB95 /* Fontspring-DEMO-greycliffcf-regular.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-regular.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-regular.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CE541113E8574CCAA93B65F4 /* Fontspring-DEMO-greycliffcf-regularoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-regularoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-regularoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AE1650BC856F4B149DE77130 /* Fontspring-DEMO-greycliffcf-thin.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-thin.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-thin.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A56601C1A3FF4B54A2611E35 /* Fontspring-DEMO-greycliffcf-thinoblique.otf */ = {isa = PBXFileReference; name = "Fontspring-DEMO-greycliffcf-thinoblique.otf"; path = "../src/assets/fonts/Fontspring-DEMO-greycliffcf-thinoblique.otf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -159,6 +195,24 @@
 				1465737798C14F4EA9F57499 /* Quicksand-Regular.ttf */,
 				972E1862B8CF4909A50E4991 /* Quicksand-SemiBold.ttf */,
 				DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */,
+				997D4CA86B2A455BACC11125 /* Fontspring-DEMO-greycliffcf-bold.otf */,
+				49B3088383504B33BB136E6F /* Fontspring-DEMO-greycliffcf-boldoblique.otf */,
+				CCAED4A01F7A4D31B7A83342 /* Fontspring-DEMO-greycliffcf-demibold.otf */,
+				ECCBBE88568149F8A99587D4 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf */,
+				B1B68C700C504B79BCC75E5C /* Fontspring-DEMO-greycliffcf-extrabold.otf */,
+				B8ED6AAC874748D584574A8C /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf */,
+				9302231FC3D346FF9D672E06 /* Fontspring-DEMO-greycliffcf-extralight.otf */,
+				F536A8D24674422FB48AC7A0 /* Fontspring-DEMO-greycliffcf-extralightoblique.otf */,
+				5EF4CFBE05234AC58C6EE0D3 /* Fontspring-DEMO-greycliffcf-heavy.otf */,
+				52237826E5024C6CB42D1743 /* Fontspring-DEMO-greycliffcf-heavyoblique.otf */,
+				CB37C011F6AC45F58E8DC0DE /* Fontspring-DEMO-greycliffcf-light.otf */,
+				216578FC8B7D47FC80D85838 /* Fontspring-DEMO-greycliffcf-lightoblique.otf */,
+				D5CEE23FEE864319A7D8AFCF /* Fontspring-DEMO-greycliffcf-medium.otf */,
+				1C41178EF80A43949EC65BA5 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf */,
+				9F90DBB147EC4DF0A56FCB95 /* Fontspring-DEMO-greycliffcf-regular.otf */,
+				CE541113E8574CCAA93B65F4 /* Fontspring-DEMO-greycliffcf-regularoblique.otf */,
+				AE1650BC856F4B149DE77130 /* Fontspring-DEMO-greycliffcf-thin.otf */,
+				A56601C1A3FF4B54A2611E35 /* Fontspring-DEMO-greycliffcf-thinoblique.otf */,
 			);
 			name = Resources;
 			path = "";
@@ -277,6 +331,24 @@
 				70A7300A9F3A418581462058 /* Quicksand-Regular.ttf in Resources */,
 				2C23C6AA984A4815BD0567CD /* Quicksand-SemiBold.ttf in Resources */,
 				97DDE695CF0945A297789282 /* Quicksand-VariableFont_wght.ttf in Resources */,
+				96A0B39A13E945C69DB2DF36 /* Fontspring-DEMO-greycliffcf-bold.otf in Resources */,
+				8215FAAF5D9546A29923001C /* Fontspring-DEMO-greycliffcf-boldoblique.otf in Resources */,
+				3D44DAA06E19496382AAAA8D /* Fontspring-DEMO-greycliffcf-demibold.otf in Resources */,
+				9FF4E3FFCC024ED28A9A7481 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf in Resources */,
+				8385BC433AAB449BB2CA1B2A /* Fontspring-DEMO-greycliffcf-extrabold.otf in Resources */,
+				481C00D7785542D8A41F10E9 /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf in Resources */,
+				DA75B20468514994852B7A75 /* Fontspring-DEMO-greycliffcf-extralight.otf in Resources */,
+				6D1E6D73004449C4B0A8D76B /* Fontspring-DEMO-greycliffcf-extralightoblique.otf in Resources */,
+				71D33BD5908344A3B513A93E /* Fontspring-DEMO-greycliffcf-heavy.otf in Resources */,
+				B4CC431276F249ADB77A775E /* Fontspring-DEMO-greycliffcf-heavyoblique.otf in Resources */,
+				5100C7A5288E4140A0094FB5 /* Fontspring-DEMO-greycliffcf-light.otf in Resources */,
+				5906681A6E0043348E6AEAC7 /* Fontspring-DEMO-greycliffcf-lightoblique.otf in Resources */,
+				9A7A899A1D22429BA3D9588C /* Fontspring-DEMO-greycliffcf-medium.otf in Resources */,
+				B5FE9C6BC9CA4EF7AEB4EB46 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf in Resources */,
+				729B3735874C42FFBF8C726E /* Fontspring-DEMO-greycliffcf-regular.otf in Resources */,
+				5E87607A02F4449683478CFE /* Fontspring-DEMO-greycliffcf-regularoblique.otf in Resources */,
+				ECD3D7F9136B44B0826F6FD5 /* Fontspring-DEMO-greycliffcf-thin.otf in Resources */,
+				4445D632A7524CF8B8CDF389 /* Fontspring-DEMO-greycliffcf-thinoblique.otf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

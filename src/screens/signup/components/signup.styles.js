@@ -47,6 +47,8 @@ const styles = StyleSheet.create({
 	checkboxWrapper: {
 		flexDirection: 'row',
 		justifyContent: 'center',
+		marginVertical:spacing.top_spacing,
+		flex:1,
 	},
 	checkbox: {
 		width: heightToDp(3.2),

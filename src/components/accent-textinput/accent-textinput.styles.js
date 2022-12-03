@@ -25,6 +25,14 @@ const styles = StyleSheet.create({
 		alignItems: 'center',
 		justifyContent: 'space-between',
 	},
+	textGoldenWrapper:{
+		position: 'absolute',
+		width: '100%',
+		height: '100%',
+		backgroundColor: colors.gold,
+		opacity: .18,
+		zIndex: -1,
+	},
 	mobile: {
 		alignSelf: 'center',
 		paddingRight: widthToDp(2),

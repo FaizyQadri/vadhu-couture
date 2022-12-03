@@ -26,6 +26,6 @@ public class SplashActivity extends AppCompatActivity {
                 startActivity(intent);
                 finish();
             }
-        }, 2550);
+        }, 2590);
     }
 }

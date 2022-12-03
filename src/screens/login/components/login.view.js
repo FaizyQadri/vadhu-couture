@@ -5,7 +5,7 @@ import AccentButton from '@components/accent-button/accent-button.index';
 import AccentTextInput from '@components/accent-textinput/accent-textinput.index';
 import PropTypes from 'prop-types';
 
-const LoginView = ({ onForget }) => {
+const LoginView = ({ onForget, onPress }) => {
 	return (
 		<ScrollView style={styles.root} contentContainerStyle={styles.wrapper}
 			keyboardShouldPersistTaps={'always'}
@@ -14,7 +14,7 @@ const LoginView = ({ onForget }) => {
 				<AccentTextInput placeholder='Enter your mobile number' />
 				<AccentTextInput placeholder='Enter password' showEye={true} />
 				<Text onPress={onForget} style={styles.forgetPassTxt}>{'Forgot your password ?'}</Text>
-				<AccentButton title={'Login'} />
+				<AccentButton title={'Login'} onPress={()=>onPress('HomeScreen')} />
 			</View>
 			<View style={styles.skipWrapper}>
 				<Text style={styles.skipText}>{'Skip'}</Text>
@@ -28,6 +28,7 @@ const LoginView = ({ onForget }) => {
 
 LoginView.propTypes = {
 	onForget: PropTypes.func,
+	onPress: PropTypes.func
 };
 
 export default LoginView;

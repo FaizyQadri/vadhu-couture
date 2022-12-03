@@ -23,33 +23,40 @@ const AuthenticationTabNavigator = () => {
 					style={styles.logo}
 				/>
 			</View>
-			<Tab.Navigator
-				style={styles.tabRoot}
-				sceneContainerStyle={styles.sceneContainerStyle}
-				screenOptions={{
-					tabBarActiveTintColor: colors.gold,
-					tabBarStyle: styles.tabBarStyle,
-					tabBarInactiveTintColor: colors.grayishBlue,
-				}}
-			>
-				<Tab.Screen
-					name="LoginScreen"
-					options={{
-						tabBarLabel: 'Log in',
+			<View style={[styles.main]}>
+				<Tab.Navigator
+					// style={styles.tabRoot}
+					sceneContainerStyle={styles.sceneContainerStyle}
+					// screenOptions={{
+					// 	tabBarActiveTintColor: colors.gold,
+					// 	tabBarStyle: styles.tabBarStyle,
+					// 	tabBarInactiveTintColor: colors.grayishBlue,
+					// }}
+					screenOptions={{
+						tabBarActiveTintColor: colors.gold,
+						tabBarIndicatorStyle: { backgroundColor: colors.gold },
+						tabBarIndicatorContainerStyle: { shadowOpacity: 0, shadowColor: colors.gold },
+					}}
+				>
+					<Tab.Screen
+						name="LoginScreen"
+						options={{
+							tabBarLabel: 'Log in',
+							animationEnabled: true,
+							tabBarIndicatorStyle: styles.tabBarIndicatorStyle,
+							tabBarLabelStyle: styles.tabBarLabelStyle,
+						}}
+						component={LoginScreen} />
+					<Tab.Screen options={{
 						animationEnabled: true,
+						tabBarLabel: 'Sign Up',
 						tabBarIndicatorStyle: styles.tabBarIndicatorStyle,
 						tabBarLabelStyle: styles.tabBarLabelStyle,
 					}}
-					component={LoginScreen} />
-				<Tab.Screen options={{
-					animationEnabled: true,
-					tabBarLabel: 'Sign Up',
-					tabBarIndicatorStyle: styles.tabBarIndicatorStyle,
-					tabBarLabelStyle: styles.tabBarLabelStyle,
-				}}
-				name="SignupScreen"
-				component={SignupScreen} />
-			</Tab.Navigator>
+					name="SignupScreen"
+					component={SignupScreen} />
+				</Tab.Navigator>
+			</View>
 		</View>
 	);
 };
@@ -66,8 +73,16 @@ const styles = StyleSheet.create({
 		backgroundColor: colors.white
 	},
 	main: {
-		flex: 1,
-		paddingTop: spacing.horizonatl_spacing,
+		// flex: 1,
+		// paddingTop: spacing.horizonatl_spacing,
+		flexGrow: 1,
+		paddingTop: heightToDp(2),
+		paddingHorizontal: spacing.horizonatl_spacing,
+		backgroundColor: colors.white,
+		justifyContent: 'space-between',
+		flexDirection: 'column',
+		borderTopRightRadius: size.loginBorderRadius,
+		borderTopLeftRadius: size.loginBorderRadius,
 	},
 	tabRoot: {
 		flexGrow: 1,

@@ -4,10 +4,10 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import AuthenticationTabNavigator from './authentication-tab-navigator';
 import { NavigationContainer } from '@react-navigation/native';
 import { constantRefs } from 'utils/constants';
-import ForgetScreen from 'screens/Forget/ForgetPassword.screen';
-import ResetPasswordScreen from 'screens/Reset/ResetPassword.screen';
-import SuccessScreen from 'screens/Success/Success.screen';
-import OtpScreen from 'screens/Otp/Otp.screen';
+import ForgetScreen from '@screens/forget/forget-password.screen';
+import ResetPasswordScreen from '@screens/reset/reset-password.screen';
+import SuccessScreen from '@screens/success/success.screen';
+import OtpScreen from '@screens/otp/otp.screen';
 
 const Stack = createNativeStackNavigator();
 
@@ -27,10 +27,10 @@ const RootStackNavigator = () => {
 						options={{
 							headerShown: false
 						}}
-					/>
+					/>					 
 				</Stack.Group>
 				<Stack.Screen
-					name='Forget'
+					name='ForgetScreen'
 					component={ForgetScreen}
 					options={{
 						headerShown: false
@@ -38,7 +38,7 @@ const RootStackNavigator = () => {
 				/>
 
 				<Stack.Screen
-					name='Reset'
+					name='ResetPasswordScreen'
 					component={ResetPasswordScreen}
 					options={{
 						headerShown: false
@@ -46,7 +46,7 @@ const RootStackNavigator = () => {
 				/>
 
 				<Stack.Screen
-					name='Success'
+					name='SuccessScreen'
 					component={SuccessScreen}
 					options={{
 						headerShown: false
@@ -54,7 +54,7 @@ const RootStackNavigator = () => {
 				/>
 
 				<Stack.Screen
-					name='Otp'
+					name='OtpScreen'
 					component={OtpScreen}
 					options={{
 						headerShown: false

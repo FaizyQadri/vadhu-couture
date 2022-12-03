@@ -9,29 +9,29 @@ const styles = StyleSheet.create({
 	main: {
 		flex: 2,
 	},
-	successImageContainer:{
-		height:128,
-		width:128,
+	successImageContainer: {
+		height: 128,
+		width: 128,
 	},
-	successFontStyle:{
+	successFontStyle: {
 		...fonts.quicksandMedium16,
-		color:colors.black,
+		color: colors.black,
 		marginVertical: heightToDp(2)
 	},
-	passwordFontSyle:{
+	passwordFontSyle: {
 		...fonts.quicksandSemiBold15
 	},
-	marginHorizontalContainer:{
-		marginHorizontal:widthToDp(9),
-		marginTop:heightToDp(7),
+	marginHorizontalContainer: {
+		marginHorizontal: widthToDp(9),
+		marginTop: heightToDp(7),
 	},
-	alignmentContainer:{
-		flex:1,
-		alignItems:"center",
-		justifyContent:"center",
+	alignmentContainer: {
+		flex: 1,
+		alignItems: 'center',
+		justifyContent: 'center',
 	},
-	buttonStyle:{
-		width:widthToDp(50)
+	buttonStyle: {
+		width: widthToDp(50)
 	}
 });
 export default styles;

@@ -18,44 +18,44 @@ const styles = StyleSheet.create({
 	textInput: {
 		width: '100%',
 		height: heightToDp(7),
-		borderWidth:.9,
-		borderColor:colors.black_ripple_color,
+		borderWidth: .9,
+		borderColor: colors.black_ripple_color,
 		backgroundColor: colors.lightGray,
 		paddingHorizontal: heightToDp(3),
 		marginVertical: heightToDp(1.5),
-		color:colors.black,
+		color: colors.black,
 		...fonts.quicksandMedium14
 	},
 	appVersionTxt: {
 		color: colors.grayishBlue,
 	},
-	forgetPasswordBackgroung:{
-		flex:1,
-		backgroundColor:colors.ue_red
+	forgetPasswordBackgroung: {
+		flex: 1,
+		backgroundColor: colors.ue_red
 	},
-	subContainer:{
-		flex:1,
-		backgroundColor:colors.white,
-		borderTopLeftRadius:widthToDp(12),
-		borderTopRightRadius:widthToDp(12)
+	subContainer: {
+		flex: 1,
+		backgroundColor: colors.white,
+		borderTopLeftRadius: widthToDp(12),
+		borderTopRightRadius: widthToDp(12)
 
 	},
-	alignContainer:{
-		flex:0.2,
-		marginHorizontal:heightToDp(2)
+	alignContainer: {
+		flex: 0.2,
+		marginHorizontal: heightToDp(2)
 	},
-	containerMargin:{
-     marginTop:heightToDp(4),
-	 marginHorizontal:widthToDp(4)
+	containerMargin: {
+		marginTop: heightToDp(4),
+		marginHorizontal: widthToDp(4)
 	},
-	marginContainer:{
-		marginTop:heightToDp(3),
-		marginBottom:heightToDp(5),
-		marginHorizontal:heightToDp(2)
+	marginContainer: {
+		marginTop: heightToDp(3),
+		marginBottom: heightToDp(5),
+		marginHorizontal: heightToDp(2)
 	},
-	marginHorizontalContainer:{
-		marginHorizontal:widthToDp(9),
-		marginTop:heightToDp(3)
+	marginHorizontalContainer: {
+		marginHorizontal: widthToDp(9),
+		marginTop: heightToDp(3)
 	}
 });
 export default styles;

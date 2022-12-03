@@ -1,5 +1,5 @@
 import React from 'react';
-import ResetView from './components/Reset.view';
+import ResetView from './components/reset.view';
 
 
 const ResetPasswordScreen = () => {

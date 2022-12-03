@@ -3,7 +3,7 @@ import React from 'react';
 import LoginScreen from '@src/screens/login/login.screens';
 import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
 import SignupScreen from '@screens/signup/signup.screens';
-import { colors, fonts, heightToDp, size, spacing, widthToDp } from '@utils/constants';
+import { colors, fonts, heightToDp, Images, size, spacing, widthToDp } from '@utils/constants';
 import { Image, StyleSheet, View } from 'react-native';
 import commonStyles from '@utils/common-styles';
 
@@ -17,7 +17,7 @@ const AuthenticationTabNavigator = () => {
 		<View style={[commonStyles.root, styles.specificStyle]}>
 			<View style={styles.logoContainer}>
 				<Image
-					source={require('@assets/images/saat_pheras_logo.png')}
+					source={Images.saatPherasLogo}
 					resizeMode='contain'
 					resizeMethod='resize'
 					style={styles.logo}

@@ -3,7 +3,7 @@ import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import AuthenticationTabNavigator from './authentication-tab-navigator';
 import { NavigationContainer } from '@react-navigation/native';
-import { constantRefs } from 'utils/constants';
+import { constantRefs } from '@utils/constants';
 import ForgetScreen from '@screens/forget/forget-password.screen';
 import ResetPasswordScreen from '@screens/reset/reset-password.screen';
 import SuccessScreen from '@screens/success/success.screen';

@@ -11,7 +11,7 @@ const AccentTextInput = ({
 	placeholder = 'placeholder',
 	maxLength,
 	onChangeText = () => { },
-	keyboardType = 'Default',
+	keyboardType = 'default',
 	secureTextEntry,
 	showPassword,
 	onShowPassword = () => null,

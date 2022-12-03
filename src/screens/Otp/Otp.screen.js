@@ -1,5 +1,5 @@
 import React from 'react';
-import OtpView from './components/Otp.view';
+import OtpView from './components/otp.view';
 
 
 const OtpScreen = () => {

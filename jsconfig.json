@@ -1,9 +1,8 @@
 {
     "compilerOptions": {
-      "baseUrl": ".",
+      "baseUrl": "./",
       "paths": {
-        "*": ["src/*"],
-        "@src/*": ["./src/*"],
+        "@src/*": ["./src"],
         "@assets/*": ["./src/assets/*"],
         "@components/*": ["./src/components/*"],
         "@redux/*": ["./src/redux/*"],

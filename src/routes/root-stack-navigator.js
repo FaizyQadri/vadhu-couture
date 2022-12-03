@@ -4,10 +4,10 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import AuthenticationTabNavigator from './authentication-tab-navigator';
 import { NavigationContainer } from '@react-navigation/native';
 import { constantRefs } from 'utils/constants';
-import ForgetScreen from 'screens/Forget/ForgetPassword.screen';
-import ResetPasswordScreen from 'screens/Reset/ResetPassword.screen';
-import SuccessScreen from 'screens/Success/Success.screen';
-import OtpScreen from 'screens/Otp/Otp.screen';
+import ForgetScreen from '@screens/forget/forget-password.screen';
+import ResetPasswordScreen from '@screens/reset/reset-password.screen';
+import SuccessScreen from '@screens/success/success.screen';
+import OtpScreen from '@screens/otp/otp.screen';
 
 const Stack = createNativeStackNavigator();
 
@@ -16,7 +16,7 @@ const RootStackNavigator = () => {
 		<NavigationContainer ref={constantRefs.navigationRef}>
 			<Stack.Navigator
 				screenOptions={{ gestureEnabled: true }}
-				initialRouteName='Forget'>
+				initialRouteName='AuthenticationTabNavigator'>
 				<Stack.Group
 					screenOptions={{
 						animation: 'slide_from_bottom'
@@ -27,40 +27,39 @@ const RootStackNavigator = () => {
 						options={{
 							headerShown: false
 						}}
-					/>
-					 
+					/>					 
 				</Stack.Group>
-						<Stack.Screen
-						name='Forget'
-						component={ForgetScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='ForgetScreen'
+					component={ForgetScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Reset'
-						component={ResetPasswordScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='ResetPasswordScreen'
+					component={ResetPasswordScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Success'
-						component={SuccessScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='SuccessScreen'
+					component={SuccessScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 
-<Stack.Screen
-						name='Otp'
-						component={OtpScreen}
-						options={{
-							headerShown: false
-						}}
-					/>
+				<Stack.Screen
+					name='OtpScreen'
+					component={OtpScreen}
+					options={{
+						headerShown: false
+					}}
+				/>
 			</Stack.Navigator>
 		</NavigationContainer>
 	);

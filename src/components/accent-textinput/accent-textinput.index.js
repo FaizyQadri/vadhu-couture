@@ -43,14 +43,7 @@ const AccentTextInput = ({
 						{showPassword ? <EyeOpen /> : <EyeClose />}
 					</TouchableOpacity>
 				)}
-				<View style={{
-					position: 'absolute',
-					width: '100%',
-					height: '100%',
-					backgroundColor: colors.gold,
-					opacity: .18,
-					zIndex: -1,
-				}} />
+				<View style={styles.textGoldenWrapper} />
 			</View>
 		</React.Fragment>
 	);

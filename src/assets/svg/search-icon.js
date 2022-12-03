@@ -7,6 +7,7 @@ const SearchIcon = (props) => (
 		width={14.956}
 		height={14.744}
 		viewBox="0 0 14.956 14.744"
+		fill={'#000000'}
 		{...props}
 	>
 		<Path

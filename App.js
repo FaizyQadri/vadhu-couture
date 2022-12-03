@@ -1,5 +1,5 @@
+import AppEntry from './src/AppEntry';
 import React from 'react';
-import AppEntry from 'AppEntry';
 
 const App = () => {
 	return (

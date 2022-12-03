@@ -1,9 +1,9 @@
 import React from 'react';
-import ForgetView from './components/contact-us.view';
+import ContactUsView from './components/contact-us.view';
 
 
-const ForgetScreen = () => {
-	return <ForgetView />;
+const ContactUsScreen = () => {
+	return <ContactUsView />;
 };
 
-export default ForgetScreen;
+export default ContactUsScreen;

@@ -1,33 +1,53 @@
 import { Text,  View } from 'react-native';
 import React from 'react';
 import styles from './contact-us.styles';
-import { colors, fonts } from '@utils/constants';
-import GlobalTextInput from '@components/global.textInput/global.textInput';
-import GlobalButton from '@components/global.button/global.button';
-import BackArrow from '@assets/svg/back-arrow';
+import BackArrow from '@assets/svg/black-back-arrow';
+import AccentButton from '@components/accent-button/accent-button.index';
+import AccentTextInput from '@components/accent-textinput/accent-textinput.index';
+import HouseSvg from '@assets/svg/house';
+import { heightToDp } from '@utils/constants';
 
-const ForgetView = () => {
+
+const ContactUsView = () => {
 	return (
 		<View style={styles.root}>
-			<View style={styles.forgetPasswordBackgroung}>
-				<View style={styles.marginContainer}>
+				<View style={styles.headerFontStyle}>
 					<BackArrow />
+					<Text style={styles.contactUsFontStyle}>Contact Us</Text>
+					<HouseSvg />
 				</View>
-				<View style={styles.alignContainer}>
-					<Text style={{ ...fonts.quicksandMedium24, color: colors.white }}>Forgot Password</Text>
-					<Text style={{ ...fonts.quicksandMedium15, color: colors.white, marginTop: 10 }}>Enter your Mobile No</Text>
-				</View>
-				<View style={styles.subContainer}>
-					<View style={styles.containerMargin}>
-						<GlobalTextInput />
+<View style={{...styles.marginContainer,marginTop:heightToDp(4) ,marginBottom:heightToDp(4)}}>
+				<Text style={styles.needHelpFontStyle}>Need help? Fill out the below details and we will reach out to you</Text>
+</View>
+
+<View style={{flex: 1}}>
+				<View style={styles.main}>
+					<View style={{...styles.marginContainer,marginBottom:heightToDp(2.5)}}>
+                <Text style={styles.nameFontStyle}>Name*</Text>
+				<AccentTextInput placeholder='Enter your mobile number' externalStyle={styles.inputBox}/>
 					</View>
-					<View style={styles.marginHorizontalContainer}>
-						<GlobalButton name="Send" />
+
+					<View style={{...styles.marginContainer,marginBottom:heightToDp(2.5)}}>
+                <Text style={styles.nameFontStyle}>Mobile Number*</Text>
+				<AccentTextInput placeholder='Enter your mobile number' externalStyle={styles.inputBox} countryCode={"+91"}/>
 					</View>
-				</View>
+
+					<View style={{...styles.marginContainer,marginBottom:heightToDp(2.5)}}>
+                <Text style={styles.nameFontStyle}>E-mail*</Text>
+				<AccentTextInput placeholder='Enter your E-mail ID' externalStyle={styles.inputBox}/>
+					</View>
+
+					<View style={{...styles.marginContainer,marginBottom:heightToDp(2.5)}}>
+                <Text style={styles.nameFontStyle}>Message</Text>
+				<AccentTextInput placeholder='Message' externalStyle={styles.extenalMessageStyle} inputExternalStyle={styles.inputMessageStyle}/>
+					</View>
+</View>
+				<AccentButton title={'Submit'} />
 			</View>
+		
+			
 		</View>
 	);
 };
 
-export default ForgetView;
+export default ContactUsView;

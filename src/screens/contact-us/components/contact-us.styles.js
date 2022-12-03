@@ -9,53 +9,39 @@ const styles = StyleSheet.create({
 	main: {
 		flex: 2,
 	},
-	appVersionWrapper: {
-		justifyContent: 'flex-end',
-		alignItems: 'center',
-		flex: 1,
-		bottom: 30,
+	inputBox:{
+		borderWidth:1,
+		bordercolor: colors.black,
 	},
-	textInput: {
-		width: '100%',
-		height: heightToDp(7),
-		borderWidth: .9,
-		borderColor: colors.black_ripple_color,
-		backgroundColor: colors.lightGray,
-		paddingHorizontal: heightToDp(3),
-		marginVertical: heightToDp(1.5),
+	nameFontStyle:{
+		...fonts.quicksandSemiBold14,
 		color: colors.black,
-		...fonts.quicksandMedium14
 	},
-	appVersionTxt: {
-		color: colors.grayishBlue,
+	marginContainer:{
+		marginHorizontal:widthToDp(5)
 	},
-	forgetPasswordBackgroung: {
-		flex: 1,
-		backgroundColor: colors.ue_red
+	headerFontStyle:{
+		flexDirection:"row",
+		alignItems: "center",
+		justifyContent: "space-between",
+		marginHorizontal:widthToDp(5),
+		marginTop:heightToDp(2)
 	},
-	subContainer: {
-		flex: 1,
-		backgroundColor: colors.white,
-		borderTopLeftRadius: widthToDp(12),
-		borderTopRightRadius: widthToDp(12)
-
+	contactUsFontStyle:{
+		...fonts.quicksandSemiBold14,
+		color: colors.black,
 	},
-	alignContainer: {
-		flex: 0.2,
-		marginHorizontal: heightToDp(2)
+	needHelpFontStyle:{
+		...fonts.quicksandSemiBold12,
+		color: colors.black,
 	},
-	containerMargin: {
-		marginTop: heightToDp(4),
-		marginHorizontal: widthToDp(4)
-	},
-	marginContainer: {
-		marginTop: heightToDp(3),
-		marginBottom: heightToDp(5),
-		marginHorizontal: heightToDp(2)
-	},
-	marginHorizontalContainer: {
-		marginHorizontal: widthToDp(9),
-		marginTop: heightToDp(3)
+	extenalMessageStyle:{
+		height:heightToDp(15),
+		alignItems: 'baseline',
+		borderWidth:1,
+		bordercolor: colors.black,
+		backgroundColor:colors.white
 	}
+	
 });
 export default styles;

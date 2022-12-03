@@ -46,6 +46,22 @@ const styles = StyleSheet.create({
 	},
 	eye:{
 		padding:spacing.horizonatl_spacing,
+	},
+	countryCodeFontStyle:{
+		...fonts.quicksandMedium14,
+		color:colors.black
+	},
+	verticalLine:{
+		height:heightToDp(3),
+		width:1,
+		backgroundColor:colors.grayishBlue,
+
+	marginLeft:widthToDp(2)
+	},
+	alignmentContainer:{
+		flexDirection:"row",
+		alignItems:"center",
+		marginLeft:widthToDp(6)
 	}
 });
 

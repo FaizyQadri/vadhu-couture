@@ -1,4 +1,4 @@
-import { TextInput, TouchableOpacity, View } from 'react-native';
+import { TextInput, TouchableOpacity, View,Text } from 'react-native';
 import React from 'react';
 import styles from './accent-textinput.styles';
 import PropTypes from 'prop-types';
@@ -17,15 +17,28 @@ const AccentTextInput = ({
 	showPassword,
 	placeholderTextColor = colors.black,
 	onShowPassword = () => null,
+	externalStyle,
+	inputExternalStyle,
+	countryCode = "",
 	showEye,
 	name,
 	...props
 }) => {
 	return (
 		<React.Fragment>
-			<View style={[styles.textinputConatiner]}>
+			<View style={[styles.textinputConatiner,externalStyle]}>
+
+{
+countryCode  != "" ? 
+				<View style={styles.alignmentContainer}>
+					<Text style={styles.countryCodeFontStyle}>{countryCode}</Text>
+					<View style={[styles.verticalLine]}></View>
+				</View>
+:
+null				
+}
 				<TextInput
-					style={styles.textinputWrapper}
+					style={{...styles.textinputWrapper,...inputExternalStyle}}
 					secureTextEntry={secureTextEntry}
 					value={value}
 					name={name}

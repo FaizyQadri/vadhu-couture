@@ -18,62 +18,62 @@ const styles = StyleSheet.create({
 	textInput: {
 		width: '100%',
 		height: heightToDp(7),
-		borderWidth:.9,
-		borderColor:colors.black_ripple_color,
+		borderWidth: .9,
+		borderColor: colors.black_ripple_color,
 		backgroundColor: colors.lightGray,
 		paddingHorizontal: heightToDp(3),
 		marginVertical: heightToDp(1.5),
-		color:colors.black,
+		color: colors.black,
 		...fonts.quicksandMedium14
 	},
 	appVersionTxt: {
 		color: colors.grayishBlue,
 	},
-	forgetPasswordBackgroung:{
-		flex:1,
-		backgroundColor:colors.strongRed
+	forgetPasswordBackgroung: {
+		flex: 1,
+		backgroundColor: colors.strongRed
 	},
-	subContainer:{
-		flex:1,
-		backgroundColor:colors.white,
-		borderTopLeftRadius:widthToDp(12),
-		borderTopRightRadius:widthToDp(12)
+	subContainer: {
+		flex: 1,
+		backgroundColor: colors.white,
+		borderTopLeftRadius: widthToDp(12),
+		borderTopRightRadius: widthToDp(12)
 
 	},
-	alignContainer:{
-		flex:0.2,
-		marginHorizontal:heightToDp(2),
-		marginVertical:heightToDp(5)
+	alignContainer: {
+		flex: 0.2,
+		marginHorizontal: heightToDp(2),
+		marginVertical: heightToDp(5)
 	},
-	containerMargin:{
-     marginTop:heightToDp(4),
-	 marginHorizontal:widthToDp(4)
+	containerMargin: {
+		marginTop: heightToDp(4),
+		marginHorizontal: widthToDp(4)
 	},
-	marginContainer:{
-		marginTop:heightToDp(3),
-		marginBottom:heightToDp(5),
-		marginHorizontal:heightToDp(2)
+	marginContainer: {
+		marginTop: heightToDp(3),
+		marginBottom: heightToDp(5),
+		marginHorizontal: heightToDp(2)
 	},
-	marginHorizontalContainer:{
-		marginHorizontal:widthToDp(9),
-		marginTop:heightToDp(3.5)
+	marginHorizontalContainer: {
+		marginHorizontal: widthToDp(9),
+		marginTop: heightToDp(3.5)
 	},
-	marginVerticalStyle:{
-		marginVertical:heightToDp(2)
+	marginVerticalStyle: {
+		marginVertical: heightToDp(2)
 	},
-	receiveCodeFontStyle:{
-	...fonts.quicksandSemiBold15,
-	color:colors.darkGray	
+	receiveCodeFontStyle: {
+		...fonts.quicksandSemiBold15,
+		color: colors.darkGray
 	},
-	resendOtpFontStyle:{
-		...fonts.quicksandSemiBold15	,
-		color:colors.gold,
-		textDecorationLine:"underline",
-		marginTop:heightToDp(1)
+	resendOtpFontStyle: {
+		...fonts.quicksandSemiBold15,
+		color: colors.gold,
+		textDecorationLine: 'underline',
+		marginTop: heightToDp(1)
 	},
-	alignItemCenter:{
-		alignItems:"center",
-		marginTop:heightToDp(5)
+	alignItemCenter: {
+		alignItems: 'center',
+		marginTop: heightToDp(5)
 	}
 });
 export default styles;

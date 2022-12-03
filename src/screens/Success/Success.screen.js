@@ -1,5 +1,5 @@
 import React from 'react';
-import SuccessView from './components/Success.view';
+import SuccessView from './components/success.view';
 
 
 const SuccessScreen = () => {

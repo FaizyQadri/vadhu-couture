@@ -1,3 +1,3 @@
-import React from "react";
+import React from 'react';
 // State
-export const [password, setPassword] = React.useState(false)
+export const [password, setPassword] = React.useState(false);

@@ -10,6 +10,11 @@ const heightToDp = (value) => {
 	return PixelRatio.roundToNearestPixel(height * value) / 100;
 };
 
+const Images = {
+	saatPherasLogo: require('@assets/images/saat_pheras_logo.png'),
+	success: require('@assets/imagessuccess.png')
+};
+
 // colors 
 const colors = {
 	white: '#FFFFFF',
@@ -71,5 +76,6 @@ export {
 	spacing,
 	fonts,
 	size,
+	Images,
 	constantRefs
 };

@@ -1,10 +1,11 @@
 import { ScrollView, Text, View } from 'react-native';
 import React from 'react';
 import styles from './login.styles';
-import AccentButton from 'components/accent-button/accent-button.index';
-import AccentTextInput from 'components/accent-textinput/accent-textinput.index';
+import AccentButton from '@components/accent-button/accent-button.index';
+import AccentTextInput from '@components/accent-textinput/accent-textinput.index';
+import PropTypes from 'prop-types';
 
-const LoginView = () => {
+const LoginView = ({ onForget }) => {
 	return (
 		<ScrollView style={styles.root} contentContainerStyle={styles.wrapper}
 			keyboardShouldPersistTaps={'always'}
@@ -12,7 +13,7 @@ const LoginView = () => {
 			<View style={styles.main}>
 				<AccentTextInput placeholder='Enter your mobile number' />
 				<AccentTextInput placeholder='Enter password' showEye={true} />
-				<Text style={styles.forgetPassTxt}>{'Forgot your password ?'}</Text>
+				<Text onPress={onForget} style={styles.forgetPassTxt}>{'Forgot your password ?'}</Text>
 				<AccentButton title={'Login'} />
 			</View>
 			<View style={styles.skipWrapper}>
@@ -23,6 +24,10 @@ const LoginView = () => {
 			</View>
 		</ScrollView>
 	);
+};
+
+LoginView.propTypes = {
+	onForget: PropTypes.func,
 };
 
 export default LoginView;

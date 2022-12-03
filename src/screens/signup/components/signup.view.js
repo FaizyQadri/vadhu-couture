@@ -1,8 +1,8 @@
 import { ScrollView, Text, View } from 'react-native';
 import React from 'react';
 import styles from './signup.styles';
-import AccentTextInput from 'components/accent-textinput/accent-textinput.index';
-import AccentButton from 'components/accent-button/accent-button.index';
+import AccentTextInput from '@components/accent-textinput/accent-textinput.index';
+import AccentButton from '@components/accent-button/accent-button.index';
 import { colors } from '@utils/constants';
 import CheckBox from '@react-native-community/checkbox';
 

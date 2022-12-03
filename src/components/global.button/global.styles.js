@@ -6,15 +6,15 @@ const styles = StyleSheet.create({
 		width: '100%',
 		height: heightToDp(5),
 		borderColor:colors.black_ripple_color,
-        borderRadius:widthToDp(2),
+		borderRadius:widthToDp(2),
 		backgroundColor: colors.ue_red,
-        alignItems:"center",
-        justifyContent:"center",
+		alignItems:'center',
+		justifyContent:'center',
 	},
-    buttonText:{
-        ...fonts.quicksandSemiBold14,
-        color:colors.white
-    }
+	buttonText:{
+		...fonts.quicksandSemiBold14,
+		color:colors.white
+	}
 });
 // ...fonts.quicksandSemiBold14
 

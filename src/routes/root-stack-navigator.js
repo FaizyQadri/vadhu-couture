@@ -19,7 +19,7 @@ const RootStackNavigator = () => {
 		<NavigationContainer ref={constantRefs.navigationRef}>
 			<Stack.Navigator
 				screenOptions={{ gestureEnabled: true }}
-				initialRouteName='ContactUs'>
+				initialRouteName='AuthenticationTabNavigator'>
 				<Stack.Group
 					screenOptions={{
 						animation: 'slide_from_bottom'
@@ -72,7 +72,7 @@ const RootStackNavigator = () => {
 						}}
 					/>
 				</Stack.Group>
-				<Stack.Screen
+				{/* <Stack.Screen
 					name='ForgetScreen'
 					component={ForgetScreen}
 					options={{
@@ -102,10 +102,9 @@ const RootStackNavigator = () => {
 					options={{
 						headerShown: false
 					}}
-				/>
+				/> */}
 
-<Stack.Screen
-
+				<Stack.Screen
 					name='ContactUs'
 					component={ContactUsScreen}
 					options={{

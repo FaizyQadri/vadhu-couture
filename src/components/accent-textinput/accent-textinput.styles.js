@@ -21,18 +21,19 @@ const styles = StyleSheet.create({
 		paddingHorizontal: spacing.horizonatl_spacing,
 		width: '100%',
 		color: colors.black,
+		backgroundColor:colors.floralWhite,
 		flexDirection: 'row',
 		alignItems: 'center',
 		justifyContent: 'space-between',
 	},
-	textGoldenWrapper:{
-		position: 'absolute',
-		width: '100%',
-		height: '100%',
-		backgroundColor: colors.gold,
-		opacity: .18,
-		zIndex: -1,
-	},
+	// textGoldenWrapper:{
+	// 	position: 'absolute',
+	// 	// width: '100%',
+	// 	height: '100%',
+	// 	backgroundColor: colors.gold,
+	// 	opacity: .18,
+	// 	zIndex: -1,
+	// },
 	mobile: {
 		alignSelf: 'center',
 		paddingRight: widthToDp(2),
@@ -46,6 +47,7 @@ const styles = StyleSheet.create({
 	},
 	eye:{
 		padding:spacing.horizonatl_spacing,
+		backgroundColor:colors.floralWhite
 	},
 	countryCodeFontStyle:{
 		...fonts.quicksandMedium14,

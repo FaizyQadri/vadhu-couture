@@ -6,7 +6,7 @@ import { colors, fonts, heightToDp, Images, size, spacing, widthToDp } from '@ut
 import SignupScreen from '@screens/signup/signup.screens';
 import { Image, StyleSheet, View } from 'react-native';
 import commonStyles from '@utils/common-styles';
-
+import Logo from '@assets/svg/logo';
 
 const LOGO_HEIGHT = heightToDp(19.25);
 const LOGO_WIDTH = widthToDp(60.1);
@@ -16,12 +16,7 @@ const AuthenticationTabNavigator = () => {
 	return (
 		<View style={[commonStyles.root, styles.specificStyle]}>
 			<View style={styles.logoContainer}>
-				<Image
-					source={Images.saatPherasLogo}
-					resizeMode='contain'
-					resizeMethod='resize'
-					style={styles.logo}
-				/>
+				<Logo/>
 			</View>
 			<View style={[styles.main]}>
 				<Tab.Navigator

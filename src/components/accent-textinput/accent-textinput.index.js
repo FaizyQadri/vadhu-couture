@@ -29,35 +29,40 @@ const AccentTextInput = ({
 			<View style={[styles.textinputConatiner,externalStyle]}>
 
 {
-countryCode  != "" ? 
-				<View style={styles.alignmentContainer}>
-					<Text style={styles.countryCodeFontStyle}>{countryCode}</Text>
-					<View style={[styles.verticalLine]}></View>
-				</View>
-:
-null				
-}
-				<TextInput
-					style={{...styles.textinputWrapper,...inputExternalStyle}}
-					secureTextEntry={secureTextEntry}
-					value={value}
-					name={name}
-					maxLength={maxLength}
-					onChangeText={text => onChangeText(name, text)}
-					placeholder={placeholder}
-					placeholderTextColor={placeholderTextColor}
-					keyboardType={keyboardType}
-					{...props}
-				/>
-				{!!showEye && (
-					<TouchableOpacity
-						style={[styles.eye]}
-						onPress={showPassword => onShowPassword(showPassword)}>
-						{showPassword ? <EyeOpen /> : <EyeClose />}
-					</TouchableOpacity>
-				)}
-				<View style={styles.textGoldenWrapper} />
-			</View>
+		countryCode  != "" ? 
+						<View style={styles.alignmentContainer}>
+							<Text style={styles.countryCodeFontStyle}>{countryCode}</Text>
+							<View style={[styles.verticalLine]}></View>
+						</View>
+		:
+		null				
+		}
+		<View style={{
+			flexDirection:'row',
+			justifyContent:'space-between'
+		}}>
+			<TextInput
+				style={{...styles.textinputWrapper,...inputExternalStyle}}
+				secureTextEntry={secureTextEntry}
+				value={value}
+				name={name}
+				maxLength={maxLength}
+				onChangeText={text => onChangeText(name, text)}
+				placeholder={placeholder}
+				placeholderTextColor={placeholderTextColor}
+				keyboardType={keyboardType}
+				{...props}
+			/>
+			{!!showEye && (
+				<TouchableOpacity
+					activeOpacity={1}
+					style={[styles.eye]}
+					onPress={showPassword => onShowPassword(showPassword)}>
+					{showPassword ? <EyeOpen /> : <EyeClose />}
+				</TouchableOpacity>
+			)}
+		</View>	
+		</View>
 		</React.Fragment>
 	);
 };

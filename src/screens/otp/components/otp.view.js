@@ -4,6 +4,7 @@ import styles from './otp.styles';
 import { colors, fonts } from '@utils/constants';
 import GlobalButton from '@components/global.button/global.button';
 
+
 const OtpView = () => {
 	return (
 		<View style={styles.root}>
@@ -17,6 +18,15 @@ const OtpView = () => {
 					<View style={styles.containerMargin}>
 						{/* <GlobalTextInput name="New Password" leftSvg={<BackArrow/>} rigthSvg={<BackArrow/>}  externalStyle={styles.marginVerticalStyle}/>
 			       <GlobalTextInput name="Confirm Password" leftSvg={<BackArrow/>} rigthSvg={<BackArrow/>} externalStyle={styles.marginVerticalStyle}/> */}
+						<View style={styles.otpAlignContainer}>
+							<View style={{...styles.otpBoxContaineir,borderWidth:1,borderColor:colors.ue_red}}></View>
+							<View style={styles.otpBoxContaineir}></View>
+							<View style={styles.otpBoxContaineir}></View>
+							<View style={styles.otpBoxContaineir}></View>
+						</View> 
+						<View style={{alignItems:'flex-end'}}>
+							<Text style={styles.timerFontStyle}>0:20</Text>
+						</View>
 					</View>
 					<View style={styles.marginHorizontalContainer}>
 						<GlobalButton name="verify" />

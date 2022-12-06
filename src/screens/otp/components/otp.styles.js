@@ -71,9 +71,29 @@ const styles = StyleSheet.create({
 		textDecorationLine: 'underline',
 		marginTop: heightToDp(1)
 	},
-	alignItemCenter: {
-		alignItems: 'center',
-		marginTop: heightToDp(5)
+	alignItemCenter:{
+		alignItems:'center',
+		marginTop:heightToDp(5)
+	},
+	otpBoxContaineir:{
+		height:widthToDp(15),
+		width:widthToDp(15),
+		borderRadius:widthToDp(1),
+		backgroundColor:colors.ue_red + 10,
+		marginHorizontal:widthToDp(4)
+
+		
+	},
+	otpAlignContainer:{
+		flexDirection:'row',
+		alignItems:'center',
+		justifyContent:'center',
+	},
+	timerFontStyle:{
+		...fonts.quicksandSemiBold15,
+		color:colors.darkGray	,
+		marginTop:widthToDp(4),
+		marginRight:widthToDp(3)
 	}
 });
 export default styles;

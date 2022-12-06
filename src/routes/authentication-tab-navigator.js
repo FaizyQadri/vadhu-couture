@@ -2,11 +2,11 @@
 import React from 'react';
 import LoginScreen from '@src/screens/login/login.screens';
 import { createMaterialTopTabNavigator } from '@react-navigation/material-top-tabs';
-import SignupScreen from '@screens/signup/signup.screens';
 import { colors, fonts, heightToDp, Images, size, spacing, widthToDp } from '@utils/constants';
-import { Image, StyleSheet, View } from 'react-native';
+import SignupScreen from '@screens/signup/signup.screens';
+import { View } from 'react-native';
 import commonStyles from '@utils/common-styles';
-
+import Logo from '@assets/svg/logo';
 
 const LOGO_HEIGHT = heightToDp(19.25);
 const LOGO_WIDTH = widthToDp(60.1);
@@ -16,28 +16,17 @@ const AuthenticationTabNavigator = () => {
 	return (
 		<View style={[commonStyles.root, styles.specificStyle]}>
 			<View style={styles.logoContainer}>
-				<Image
-					source={Images.saatPherasLogo}
-					resizeMode='contain'
-					resizeMethod='resize'
-					style={styles.logo}
-				/>
+				<Logo/>
 			</View>
 			<View style={[styles.main]}>
 				<Tab.Navigator
-					// style={styles.tabRoot}
 					sceneContainerStyle={styles.sceneContainerStyle}
-					keyboardDismissMode="on-drag"
-					// screenOptions={{
-					// 	tabBarActiveTintColor: colors.gold,
-					// 	tabBarStyle: styles.tabBarStyle,
-					// 	tabBarInactiveTintColor: colors.grayishBlue,
-					// }}
 					screenOptions={{
 						tabBarActiveTintColor: colors.gold,
-						tabBarIndicatorStyle: { backgroundColor: colors.gold },
-						tabBarIndicatorContainerStyle: { shadowOpacity: 0, shadowColor: colors.gold },
+						tabBarInactiveTintColor: colors.grayishBlue,
+						tabBarStyle: styles.tabBarStyle,
 					}}
+					keyboardDismissMode="on-drag"
 				>
 					<Tab.Screen
 						name="LoginScreen"
@@ -70,12 +59,9 @@ const styles = StyleSheet.create({
 		backgroundColor: colors.ue_red,
 	},
 	sceneContainerStyle: {
-		paddingHorizontal: spacing.horizonatl_spacing,
 		backgroundColor: colors.white
 	},
 	main: {
-		// flex: 1,
-		// paddingTop: spacing.horizonatl_spacing,
 		flexGrow: 1,
 		paddingTop: heightToDp(2),
 		paddingHorizontal: spacing.horizonatl_spacing,
@@ -85,18 +71,9 @@ const styles = StyleSheet.create({
 		borderTopRightRadius: size.loginBorderRadius,
 		borderTopLeftRadius: size.loginBorderRadius,
 	},
-	tabRoot: {
-		flexGrow: 1,
-		backgroundColor: colors.white,
-		borderTopRightRadius: size.loginBorderRadius,
-		borderTopLeftRadius: size.loginBorderRadius,
-		elevation: 5
-	},
 	tabBarStyle: {
 		shadowColor: colors.gold,
-		paddingTop: spacing.horizonatl_spacing,
-		marginHorizontal: spacing.horizonatl_spacing,
-		elevation: 0,
+		elevation: 4,
 	},
 	tabBarLabelStyle: {
 		...fonts.quicksandMedium14,
@@ -116,6 +93,5 @@ const styles = StyleSheet.create({
 	logo: {
 		height: LOGO_HEIGHT,
 		width: LOGO_WIDTH
-
 	}
 });

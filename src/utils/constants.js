@@ -1,6 +1,6 @@
 import { createRef } from 'react';
 import { Dimensions, PixelRatio } from 'react-native';
-const { height, width } = Dimensions.get('window');
+export const { height, width } = Dimensions.get('window');
 
 const widthToDp = (value) => {
 	return PixelRatio.roundToNearestPixel(width * value) / 100;
@@ -12,7 +12,11 @@ const heightToDp = (value) => {
 
 const Images = {
 	saatPherasLogo: require('@assets/images/saat_pheras_logo.png'),
-	success: require('@assets/images/success.png')
+	success: require('@assets/images/success.png'),
+	banner: require('@assets/images/banner.png'),
+	product: require('@assets/images/product.png'),
+	banner2: require('@assets/images/banner2.png'),
+	banner3: require('@assets/images/banner3.png'),
 };
 
 // colors 
@@ -23,7 +27,9 @@ const colors = {
 	gold: '#AC8400',
 	darkGray: '#636363',
 	lightGray: '#FAFAFA',
+	crayola:'#DBCA91',
 	grayishBlue: '#727D8D',
+	floralWhite:'#FAF8F0',
 	grey: '#707070',
 	platinum: '#E4E4E4',
 	black_ripple_color: 'rgba(0,0,0,0.2)',
@@ -42,7 +48,8 @@ const spacing = {
 const size = {
 	accentBtnHeight: Math.round(heightToDp(6)),
 	accentBtnRadius: Math.round(widthToDp(3)),
-	loginBorderRadius: Math.round(widthToDp(12.8))
+	loginBorderRadius: Math.round(widthToDp(12.8)),
+	buttoniconsize: Math.round(widthToDp(9))
 };
 
 // fonts
@@ -55,13 +62,17 @@ const fonts = {
 	quicksandRegular12: getFonts(3, 'Quicksand-Regular'),
 	quicksandRegular14: getFonts(3.5, 'Quicksand-Regular'),
 	quicksandMedium14: getFonts(3.5, 'Quicksand-Medium'),
-	quicksandBold12: getFonts(3, 'Quicksand-Bold'),
+	quicksandSemiBold12: getFonts(3.0, 'Quicksand-SemiBold'),
 	quicksandSemiBold14: getFonts(3.5, 'Quicksand-SemiBold'),
 	quicksandSemiBold15: getFonts(3.6, 'Quicksand-SemiBold'),
 	quicksandMedium15: getFonts(3.6, 'Quicksand-Medium'),
 	quicksandMedium16: getFonts(3.9, 'Quicksand-Bold'),
 	quicksandMedium24: getFonts(5.5, 'Quicksand-SemiBold'),
-
+	quicksandBold12: getFonts(3, 'Quicksand-Bold'),
+	greycliffcfRegular14: (3.5, 'Fontspring-DEMO-greycliffcf-regular'),
+	greycliffcfMedium10: getFonts(2.8, 'Fontspring-DEMO-greycliffcf-medium'),
+	greycliffcfMedium12: getFonts(3, 'Fontspring-DEMO-greycliffcf-medium'),
+	greycliffcfDemiBold12: getFonts(3, 'Fontspring-DEMO-greycliffcf-demibold')
 };
 
 // refs

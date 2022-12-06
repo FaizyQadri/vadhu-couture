@@ -3,8 +3,7 @@ import { colors, fonts, heightToDp, size, spacing, widthToDp } from '@utils/cons
 
 const styles = StyleSheet.create({
 	textinputConatiner:{
-		// backgroundColor: colors.gold,
-		// opacity:.29,
+		backgroundColor: colors.lightGray,
 		width: '100%',
 		height: size.accentBtnHeight,
 		// borderColor: colors.black_ripple_color,
@@ -21,10 +20,19 @@ const styles = StyleSheet.create({
 		paddingHorizontal: spacing.horizonatl_spacing,
 		width: '100%',
 		color: colors.black,
+		backgroundColor:colors.floralWhite,
 		flexDirection: 'row',
 		alignItems: 'center',
 		justifyContent: 'space-between',
 	},
+	// textGoldenWrapper:{
+	// 	position: 'absolute',
+	// 	// width: '100%',
+	// 	height: '100%',
+	// 	backgroundColor: colors.gold,
+	// 	opacity: .18,
+	// 	zIndex: -1,
+	// },
 	mobile: {
 		alignSelf: 'center',
 		paddingRight: widthToDp(2),
@@ -38,6 +46,23 @@ const styles = StyleSheet.create({
 	},
 	eye:{
 		padding:spacing.horizonatl_spacing,
+		backgroundColor:colors.floralWhite
+	},
+	countryCodeFontStyle:{
+		...fonts.quicksandMedium14,
+		color:colors.black
+	},
+	verticalLine:{
+		height:heightToDp(3),
+		width:1,
+		backgroundColor:colors.grayishBlue,
+
+		marginLeft:widthToDp(2)
+	},
+	alignmentContainer:{
+		flexDirection:'row',
+		alignItems:'center',
+		marginLeft:widthToDp(6)
 	}
 });
 

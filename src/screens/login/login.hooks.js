@@ -4,11 +4,21 @@ import { useNavigation } from '@react-navigation/native';
 const useLogin = () => {
 	const navigation = useNavigation();
 	const onForget = ()=>navigation.navigate('ForgetScreen');
+	const onPress = (screenName)=> navigation.navigate(screenName);
 	return {
-		onForget
+		onForget,
+		onPress
 	};
 };
 
+
+const useOtp = () => {
+	const navigation = useNavigation();
+	const onOtp = ()=>navigation.navigate('OtpScreen');
+	return {
+		onOtp
+	};
+};
 export {
 	useLogin
 };

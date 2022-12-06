@@ -1,8 +1,8 @@
 import {  Keyboard, KeyboardAvoidingView, Platform, SafeAreaView, StatusBar,TouchableWithoutFeedback } from 'react-native';
 import React from 'react';
-import RootStackNavigator from 'routes/root-stack-navigator';
-import commonStyles from 'utils/common-styles';
-import { colors } from 'utils/constants';
+import RootStackNavigator from '@routes/root-stack-navigator';
+import commonStyles from '@utils/common-styles';
+import { colors } from '@utils/constants';
 
 const AppEntry = () => {
 	return (

@@ -1,4 +1,4 @@
-import { TextInput, TouchableOpacity, View } from 'react-native';
+import { TextInput, TouchableOpacity, View,Text } from 'react-native';
 import React from 'react';
 import styles from './accent-textinput.styles';
 import PropTypes from 'prop-types';
@@ -17,40 +17,51 @@ const AccentTextInput = ({
 	showPassword,
 	placeholderTextColor = colors.black,
 	onShowPassword = () => null,
+	externalStyle,
+	inputExternalStyle,
+	countryCode = '',
 	showEye,
 	name,
 	...props
 }) => {
 	return (
 		<React.Fragment>
-			<View style={[styles.textinputConatiner]}>
-				<TextInput
-					style={styles.textinputWrapper}
-					secureTextEntry={secureTextEntry}
-					value={value}
-					name={name}
-					maxLength={maxLength}
-					onChangeText={text => onChangeText(name, text)}
-					placeholder={placeholder}
-					placeholderTextColor={placeholderTextColor}
-					keyboardType={keyboardType}
-					{...props}
-				/>
-				{!!showEye && (
-					<TouchableOpacity
-						style={[styles.eye]}
-						onPress={showPassword => onShowPassword(showPassword)}>
-						{showPassword ? <EyeOpen /> : <EyeClose />}
-					</TouchableOpacity>
-				)}
+			<View style={[styles.textinputConatiner,externalStyle]}>
+
+				{
+					countryCode  != '' ? 
+						<View style={styles.alignmentContainer}>
+							<Text style={styles.countryCodeFontStyle}>{countryCode}</Text>
+							<View style={[styles.verticalLine]}></View>
+						</View>
+						:
+						null				
+				}
 				<View style={{
-					position: 'absolute',
-					width: '100%',
-					height: '100%',
-					backgroundColor: colors.gold,
-					opacity: .18,
-					zIndex: -1,
-				}} />
+					flexDirection:'row',
+					justifyContent:'space-between'
+				}}>
+					<TextInput
+						style={{...styles.textinputWrapper,...inputExternalStyle}}
+						secureTextEntry={secureTextEntry}
+						value={value}
+						name={name}
+						maxLength={maxLength}
+						onChangeText={text => onChangeText(name, text)}
+						placeholder={placeholder}
+						placeholderTextColor={placeholderTextColor}
+						keyboardType={keyboardType}
+						{...props}
+					/>
+					{!!showEye && (
+						<TouchableOpacity
+							activeOpacity={1}
+							style={[styles.eye]}
+							onPress={showPassword => onShowPassword(showPassword)}>
+							{showPassword ? <EyeOpen /> : <EyeClose />}
+						</TouchableOpacity>
+					)}
+				</View>	
 			</View>
 		</React.Fragment>
 	);

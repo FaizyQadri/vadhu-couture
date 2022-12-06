@@ -1,4 +1,4 @@
-import { Text, View } from 'react-native';
+import { Text,  View } from 'react-native';
 import React from 'react';
 import styles from './forget.styles';
 import { colors, fonts } from '@utils/constants';
@@ -22,7 +22,7 @@ const ForgetView = () => {
 						<GlobalTextInput />
 					</View>
 					<View style={styles.marginHorizontalContainer}>
-						<GlobalButton name="Send"/>
+						<GlobalButton name="Send" />
 					</View>
 				</View>
 			</View>

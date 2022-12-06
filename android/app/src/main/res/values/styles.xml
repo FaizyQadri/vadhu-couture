@@ -13,6 +13,6 @@
         <item name="android:windowSplashscreenContent" tools:targetApi="o">@layout/activity_splash</item>
         <item name="android:statusBarColor">@color/primary_color</item>
         <item name="android:navigationBarColor">@color/primary_color</item>
-    </style>
+    </style>    
     
 </resources>

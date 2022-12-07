@@ -8,36 +8,36 @@
 
 /* Begin PBXBuildFile section */
 		00E356F31AD99517003FC87E /* saatpherasTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* saatpherasTests.m */; };
-		0C80B921A6F3F58F76C31292 /* libPods-saatpheras.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-saatpheras.a */; };
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		1454346BC854B454F08DE7E2 /* libPods-saatpheras.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 1CD433D770694D399A65788A /* libPods-saatpheras.a */; };
 		2C23C6AA984A4815BD0567CD /* Quicksand-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 972E1862B8CF4909A50E4991 /* Quicksand-SemiBold.ttf */; };
+		3D44DAA06E19496382AAAA8D /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		4445D632A7524CF8B8CDF389 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		481C00D7785542D8A41F10E9 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		5100C7A5288E4140A0094FB5 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		5906681A6E0043348E6AEAC7 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		5E87607A02F4449683478CFE /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		6626E84910A15A24E097BD42 /* libPods-saatpheras-saatpherasTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AA4A4810322D1D7B4BDD9AE /* libPods-saatpheras-saatpherasTests.a */; };
+		6D1E6D73004449C4B0A8D76B /* BuildFile in Resources */ = {isa = PBXBuildFile; };
 		70A7300A9F3A418581462058 /* Quicksand-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1465737798C14F4EA9F57499 /* Quicksand-Regular.ttf */; };
-		7699B88040F8A987B510C191 /* libPods-saatpheras-saatpherasTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 19F6CBCC0A4E27FBF8BF4A61 /* libPods-saatpheras-saatpherasTests.a */; };
+		71D33BD5908344A3B513A93E /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		729B3735874C42FFBF8C726E /* BuildFile in Resources */ = {isa = PBXBuildFile; };
 		7D82CAA417A64EA7BFA52EFF /* Quicksand-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6B06B0F5C5534655B3D37B81 /* Quicksand-Light.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8215FAAF5D9546A29923001C /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		8385BC433AAB449BB2CA1B2A /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		96A0B39A13E945C69DB2DF36 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
 		97DDE695CF0945A297789282 /* Quicksand-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */; };
+		9A7A899A1D22429BA3D9588C /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		9FF4E3FFCC024ED28A9A7481 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
 		ACFD85B1E60D49ABB2B1E062 /* Quicksand-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1EC4054F7A4F432399D4FE4B /* Quicksand-Bold.ttf */; };
 		B2039AA2C6864F0E886BBCE9 /* Quicksand-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 875BC05397D7405DB049D87B /* Quicksand-Medium.ttf */; };
-		96A0B39A13E945C69DB2DF36 /* Fontspring-DEMO-greycliffcf-bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 997D4CA86B2A455BACC11125 /* Fontspring-DEMO-greycliffcf-bold.otf */; };
-		8215FAAF5D9546A29923001C /* Fontspring-DEMO-greycliffcf-boldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 49B3088383504B33BB136E6F /* Fontspring-DEMO-greycliffcf-boldoblique.otf */; };
-		3D44DAA06E19496382AAAA8D /* Fontspring-DEMO-greycliffcf-demibold.otf in Resources */ = {isa = PBXBuildFile; fileRef = CCAED4A01F7A4D31B7A83342 /* Fontspring-DEMO-greycliffcf-demibold.otf */; };
-		9FF4E3FFCC024ED28A9A7481 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = ECCBBE88568149F8A99587D4 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf */; };
-		8385BC433AAB449BB2CA1B2A /* Fontspring-DEMO-greycliffcf-extrabold.otf in Resources */ = {isa = PBXBuildFile; fileRef = B1B68C700C504B79BCC75E5C /* Fontspring-DEMO-greycliffcf-extrabold.otf */; };
-		481C00D7785542D8A41F10E9 /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = B8ED6AAC874748D584574A8C /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf */; };
-		DA75B20468514994852B7A75 /* Fontspring-DEMO-greycliffcf-extralight.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9302231FC3D346FF9D672E06 /* Fontspring-DEMO-greycliffcf-extralight.otf */; };
-		6D1E6D73004449C4B0A8D76B /* Fontspring-DEMO-greycliffcf-extralightoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = F536A8D24674422FB48AC7A0 /* Fontspring-DEMO-greycliffcf-extralightoblique.otf */; };
-		71D33BD5908344A3B513A93E /* Fontspring-DEMO-greycliffcf-heavy.otf in Resources */ = {isa = PBXBuildFile; fileRef = 5EF4CFBE05234AC58C6EE0D3 /* Fontspring-DEMO-greycliffcf-heavy.otf */; };
-		B4CC431276F249ADB77A775E /* Fontspring-DEMO-greycliffcf-heavyoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 52237826E5024C6CB42D1743 /* Fontspring-DEMO-greycliffcf-heavyoblique.otf */; };
-		5100C7A5288E4140A0094FB5 /* Fontspring-DEMO-greycliffcf-light.otf in Resources */ = {isa = PBXBuildFile; fileRef = CB37C011F6AC45F58E8DC0DE /* Fontspring-DEMO-greycliffcf-light.otf */; };
-		5906681A6E0043348E6AEAC7 /* Fontspring-DEMO-greycliffcf-lightoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 216578FC8B7D47FC80D85838 /* Fontspring-DEMO-greycliffcf-lightoblique.otf */; };
-		9A7A899A1D22429BA3D9588C /* Fontspring-DEMO-greycliffcf-medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = D5CEE23FEE864319A7D8AFCF /* Fontspring-DEMO-greycliffcf-medium.otf */; };
-		B5FE9C6BC9CA4EF7AEB4EB46 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = 1C41178EF80A43949EC65BA5 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf */; };
-		729B3735874C42FFBF8C726E /* Fontspring-DEMO-greycliffcf-regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9F90DBB147EC4DF0A56FCB95 /* Fontspring-DEMO-greycliffcf-regular.otf */; };
-		5E87607A02F4449683478CFE /* Fontspring-DEMO-greycliffcf-regularoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = CE541113E8574CCAA93B65F4 /* Fontspring-DEMO-greycliffcf-regularoblique.otf */; };
-		ECD3D7F9136B44B0826F6FD5 /* Fontspring-DEMO-greycliffcf-thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = AE1650BC856F4B149DE77130 /* Fontspring-DEMO-greycliffcf-thin.otf */; };
-		4445D632A7524CF8B8CDF389 /* Fontspring-DEMO-greycliffcf-thinoblique.otf in Resources */ = {isa = PBXBuildFile; fileRef = A56601C1A3FF4B54A2611E35 /* Fontspring-DEMO-greycliffcf-thinoblique.otf */; };
+		B4CC431276F249ADB77A775E /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		B5FE9C6BC9CA4EF7AEB4EB46 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		DA75B20468514994852B7A75 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
+		ECD3D7F9136B44B0826F6FD5 /* BuildFile in Resources */ = {isa = PBXBuildFile; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -54,6 +54,7 @@
 		00E356EE1AD99517003FC87E /* saatpherasTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = saatpherasTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* saatpherasTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = saatpherasTests.m; sourceTree = "<group>"; };
+		0AA4A4810322D1D7B4BDD9AE /* libPods-saatpheras-saatpherasTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-saatpheras-saatpherasTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07F961A680F5B00A75B9A /* saatpheras.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = saatpheras.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = saatpheras/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = saatpheras/AppDelegate.mm; sourceTree = "<group>"; };
@@ -61,17 +62,16 @@
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = saatpheras/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = saatpheras/main.m; sourceTree = "<group>"; };
 		1465737798C14F4EA9F57499 /* Quicksand-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-Regular.ttf"; path = "../src/assets/fonts/Quicksand-Regular.ttf"; sourceTree = "<group>"; };
-		19F6CBCC0A4E27FBF8BF4A61 /* libPods-saatpheras-saatpherasTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-saatpheras-saatpherasTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CD433D770694D399A65788A /* libPods-saatpheras.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-saatpheras.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		1EC4054F7A4F432399D4FE4B /* Quicksand-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-Bold.ttf"; path = "../src/assets/fonts/Quicksand-Bold.ttf"; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B /* Pods-saatpheras.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras.debug.xcconfig"; path = "Target Support Files/Pods-saatpheras/Pods-saatpheras.debug.xcconfig"; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79 /* Pods-saatpheras.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras.release.xcconfig"; path = "Target Support Files/Pods-saatpheras/Pods-saatpheras.release.xcconfig"; sourceTree = "<group>"; };
-		5B7EB9410499542E8C5724F5 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras-saatpherasTests.debug.xcconfig"; path = "Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests.debug.xcconfig"; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78 /* libPods-saatpheras.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-saatpheras.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2AA6F2AC515C53CDC7392E80 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras-saatpherasTests.debug.xcconfig"; path = "Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests.debug.xcconfig"; sourceTree = "<group>"; };
 		6B06B0F5C5534655B3D37B81 /* Quicksand-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-Light.ttf"; path = "../src/assets/fonts/Quicksand-Light.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = saatpheras/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		875BC05397D7405DB049D87B /* Quicksand-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-Medium.ttf"; path = "../src/assets/fonts/Quicksand-Medium.ttf"; sourceTree = "<group>"; };
-		89C6BE57DB24E9ADA2F236DE /* Pods-saatpheras-saatpherasTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras-saatpherasTests.release.xcconfig"; path = "Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests.release.xcconfig"; sourceTree = "<group>"; };
 		972E1862B8CF4909A50E4991 /* Quicksand-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-SemiBold.ttf"; path = "../src/assets/fonts/Quicksand-SemiBold.ttf"; sourceTree = "<group>"; };
+		A72927B229949CD61F789E17 /* Pods-saatpheras.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras.debug.xcconfig"; path = "Target Support Files/Pods-saatpheras/Pods-saatpheras.debug.xcconfig"; sourceTree = "<group>"; };
+		AAD50F8CFA1480E0AE451147 /* Pods-saatpheras.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras.release.xcconfig"; path = "Target Support Files/Pods-saatpheras/Pods-saatpheras.release.xcconfig"; sourceTree = "<group>"; };
+		D50BA239F78ABDE8A32FF7F9 /* Pods-saatpheras-saatpherasTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-saatpheras-saatpherasTests.release.xcconfig"; path = "Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests.release.xcconfig"; sourceTree = "<group>"; };
 		DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Quicksand-VariableFont_wght.ttf"; path = "../src/assets/fonts/Quicksand-VariableFont_wght.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
@@ -81,7 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7699B88040F8A987B510C191 /* libPods-saatpheras-saatpherasTests.a in Frameworks */,
+				6626E84910A15A24E097BD42 /* libPods-saatpheras-saatpherasTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -89,7 +89,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 /* libPods-saatpheras.a in Frameworks */,
+				1454346BC854B454F08DE7E2 /* libPods-saatpheras.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -130,8 +130,8 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				5DCACB8F33CDC322A6C60F78 /* libPods-saatpheras.a */,
-				19F6CBCC0A4E27FBF8BF4A61 /* libPods-saatpheras-saatpherasTests.a */,
+				1CD433D770694D399A65788A /* libPods-saatpheras.a */,
+				0AA4A4810322D1D7B4BDD9AE /* libPods-saatpheras-saatpherasTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -177,24 +177,6 @@
 				1465737798C14F4EA9F57499 /* Quicksand-Regular.ttf */,
 				972E1862B8CF4909A50E4991 /* Quicksand-SemiBold.ttf */,
 				DD01DE5571514DE9B846A1F8 /* Quicksand-VariableFont_wght.ttf */,
-				997D4CA86B2A455BACC11125 /* Fontspring-DEMO-greycliffcf-bold.otf */,
-				49B3088383504B33BB136E6F /* Fontspring-DEMO-greycliffcf-boldoblique.otf */,
-				CCAED4A01F7A4D31B7A83342 /* Fontspring-DEMO-greycliffcf-demibold.otf */,
-				ECCBBE88568149F8A99587D4 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf */,
-				B1B68C700C504B79BCC75E5C /* Fontspring-DEMO-greycliffcf-extrabold.otf */,
-				B8ED6AAC874748D584574A8C /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf */,
-				9302231FC3D346FF9D672E06 /* Fontspring-DEMO-greycliffcf-extralight.otf */,
-				F536A8D24674422FB48AC7A0 /* Fontspring-DEMO-greycliffcf-extralightoblique.otf */,
-				5EF4CFBE05234AC58C6EE0D3 /* Fontspring-DEMO-greycliffcf-heavy.otf */,
-				52237826E5024C6CB42D1743 /* Fontspring-DEMO-greycliffcf-heavyoblique.otf */,
-				CB37C011F6AC45F58E8DC0DE /* Fontspring-DEMO-greycliffcf-light.otf */,
-				216578FC8B7D47FC80D85838 /* Fontspring-DEMO-greycliffcf-lightoblique.otf */,
-				D5CEE23FEE864319A7D8AFCF /* Fontspring-DEMO-greycliffcf-medium.otf */,
-				1C41178EF80A43949EC65BA5 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf */,
-				9F90DBB147EC4DF0A56FCB95 /* Fontspring-DEMO-greycliffcf-regular.otf */,
-				CE541113E8574CCAA93B65F4 /* Fontspring-DEMO-greycliffcf-regularoblique.otf */,
-				AE1650BC856F4B149DE77130 /* Fontspring-DEMO-greycliffcf-thin.otf */,
-				A56601C1A3FF4B54A2611E35 /* Fontspring-DEMO-greycliffcf-thinoblique.otf */,
 			);
 			name = Resources;
 			path = "";
@@ -203,23 +185,10 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B /* Pods-saatpheras.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-saatpheras.release.xcconfig */,
-				5B7EB9410499542E8C5724F5 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */,
-				89C6BE57DB24E9ADA2F236DE /* Pods-saatpheras-saatpherasTests.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-			path = "";
-			sourceTree = "<group>";
-		};
-		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				3B4392A12AC88292D35C810B /* Pods-saatpheras.debug.xcconfig */,
-				5709B34CF0A7D63546082F79 /* Pods-saatpheras.release.xcconfig */,
-				5B7EB9410499542E8C5724F5 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */,
-				89C6BE57DB24E9ADA2F236DE /* Pods-saatpheras-saatpherasTests.release.xcconfig */,
+				A72927B229949CD61F789E17 /* Pods-saatpheras.debug.xcconfig */,
+				AAD50F8CFA1480E0AE451147 /* Pods-saatpheras.release.xcconfig */,
+				2AA6F2AC515C53CDC7392E80 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */,
+				D50BA239F78ABDE8A32FF7F9 /* Pods-saatpheras-saatpherasTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -231,12 +200,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "saatpherasTests" */;
 			buildPhases = (
-				A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */,
+				490F207B9B3A0A4A76D0E05E /* [CP] Check Pods Manifest.lock */,
 				00E356EA1AD99517003FC87E /* Sources */,
 				00E356EB1AD99517003FC87E /* Frameworks */,
 				00E356EC1AD99517003FC87E /* Resources */,
-				C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */,
-				F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */,
+				8A0E8687C46D9B60FD5A43C2 /* [CP] Embed Pods Frameworks */,
+				60EC92669AB99A8B2751E0FF /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -252,14 +221,14 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "saatpheras" */;
 			buildPhases = (
-				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				6EBEEBAF27D57FBD96A228E3 /* [CP] Check Pods Manifest.lock */,
 				FD10A7F022414F080027D42C /* Start Packager */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
-				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
-				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+				107C33F6E77296ED0B739762 /* [CP] Embed Pods Frameworks */,
+				24ED3AB492A1C44E8E23D736 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -326,24 +295,24 @@
 				70A7300A9F3A418581462058 /* Quicksand-Regular.ttf in Resources */,
 				2C23C6AA984A4815BD0567CD /* Quicksand-SemiBold.ttf in Resources */,
 				97DDE695CF0945A297789282 /* Quicksand-VariableFont_wght.ttf in Resources */,
-				96A0B39A13E945C69DB2DF36 /* Fontspring-DEMO-greycliffcf-bold.otf in Resources */,
-				8215FAAF5D9546A29923001C /* Fontspring-DEMO-greycliffcf-boldoblique.otf in Resources */,
-				3D44DAA06E19496382AAAA8D /* Fontspring-DEMO-greycliffcf-demibold.otf in Resources */,
-				9FF4E3FFCC024ED28A9A7481 /* Fontspring-DEMO-greycliffcf-demiboldoblique.otf in Resources */,
-				8385BC433AAB449BB2CA1B2A /* Fontspring-DEMO-greycliffcf-extrabold.otf in Resources */,
-				481C00D7785542D8A41F10E9 /* Fontspring-DEMO-greycliffcf-extraboldoblique.otf in Resources */,
-				DA75B20468514994852B7A75 /* Fontspring-DEMO-greycliffcf-extralight.otf in Resources */,
-				6D1E6D73004449C4B0A8D76B /* Fontspring-DEMO-greycliffcf-extralightoblique.otf in Resources */,
-				71D33BD5908344A3B513A93E /* Fontspring-DEMO-greycliffcf-heavy.otf in Resources */,
-				B4CC431276F249ADB77A775E /* Fontspring-DEMO-greycliffcf-heavyoblique.otf in Resources */,
-				5100C7A5288E4140A0094FB5 /* Fontspring-DEMO-greycliffcf-light.otf in Resources */,
-				5906681A6E0043348E6AEAC7 /* Fontspring-DEMO-greycliffcf-lightoblique.otf in Resources */,
-				9A7A899A1D22429BA3D9588C /* Fontspring-DEMO-greycliffcf-medium.otf in Resources */,
-				B5FE9C6BC9CA4EF7AEB4EB46 /* Fontspring-DEMO-greycliffcf-mediumoblique.otf in Resources */,
-				729B3735874C42FFBF8C726E /* Fontspring-DEMO-greycliffcf-regular.otf in Resources */,
-				5E87607A02F4449683478CFE /* Fontspring-DEMO-greycliffcf-regularoblique.otf in Resources */,
-				ECD3D7F9136B44B0826F6FD5 /* Fontspring-DEMO-greycliffcf-thin.otf in Resources */,
-				4445D632A7524CF8B8CDF389 /* Fontspring-DEMO-greycliffcf-thinoblique.otf in Resources */,
+				96A0B39A13E945C69DB2DF36 /* BuildFile in Resources */,
+				8215FAAF5D9546A29923001C /* BuildFile in Resources */,
+				3D44DAA06E19496382AAAA8D /* BuildFile in Resources */,
+				9FF4E3FFCC024ED28A9A7481 /* BuildFile in Resources */,
+				8385BC433AAB449BB2CA1B2A /* BuildFile in Resources */,
+				481C00D7785542D8A41F10E9 /* BuildFile in Resources */,
+				DA75B20468514994852B7A75 /* BuildFile in Resources */,
+				6D1E6D73004449C4B0A8D76B /* BuildFile in Resources */,
+				71D33BD5908344A3B513A93E /* BuildFile in Resources */,
+				B4CC431276F249ADB77A775E /* BuildFile in Resources */,
+				5100C7A5288E4140A0094FB5 /* BuildFile in Resources */,
+				5906681A6E0043348E6AEAC7 /* BuildFile in Resources */,
+				9A7A899A1D22429BA3D9588C /* BuildFile in Resources */,
+				B5FE9C6BC9CA4EF7AEB4EB46 /* BuildFile in Resources */,
+				729B3735874C42FFBF8C726E /* BuildFile in Resources */,
+				5E87607A02F4449683478CFE /* BuildFile in Resources */,
+				ECD3D7F9136B44B0826F6FD5 /* BuildFile in Resources */,
+				4445D632A7524CF8B8CDF389 /* BuildFile in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -366,7 +335,7 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
 		};
-		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+		107C33F6E77296ED0B739762 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -383,7 +352,24 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		A55EABD7B0C7F3A422A6CC61 /* [CP] Check Pods Manifest.lock */ = {
+		24ED3AB492A1C44E8E23D736 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		490F207B9B3A0A4A76D0E05E /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -405,7 +391,24 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+		60EC92669AB99A8B2751E0FF /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6EBEEBAF27D57FBD96A228E3 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -427,7 +430,7 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		C59DA0FBD6956966B86A3779 /* [CP] Embed Pods Frameworks */ = {
+		8A0E8687C46D9B60FD5A43C2 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -442,40 +445,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras/Pods-saatpheras-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F6A41C54EA430FDDC6A6ED99 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-saatpheras-saatpherasTests/Pods-saatpheras-saatpherasTests-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		FD10A7F022414F080027D42C /* Start Packager */ = {
@@ -530,7 +499,7 @@
 /* Begin XCBuildConfiguration section */
 		00E356F61AD99517003FC87E /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5B7EB9410499542E8C5724F5 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */;
+			baseConfigurationReference = 2AA6F2AC515C53CDC7392E80 /* Pods-saatpheras-saatpherasTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -557,7 +526,7 @@
 		};
 		00E356F71AD99517003FC87E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 89C6BE57DB24E9ADA2F236DE /* Pods-saatpheras-saatpherasTests.release.xcconfig */;
+			baseConfigurationReference = D50BA239F78ABDE8A32FF7F9 /* Pods-saatpheras-saatpherasTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COPY_PHASE_STRIP = NO;
@@ -581,7 +550,7 @@
 		};
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-saatpheras.debug.xcconfig */;
+			baseConfigurationReference = A72927B229949CD61F789E17 /* Pods-saatpheras.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -607,7 +576,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-saatpheras.release.xcconfig */;
+			baseConfigurationReference = AAD50F8CFA1480E0AE451147 /* Pods-saatpheras.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
